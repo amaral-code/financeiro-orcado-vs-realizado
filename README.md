@@ -2,7 +2,7 @@
 
 > **Pergunta de negócio:** a Indústria Pampa bateu a meta de receita em 2025, mas o lucro operacional (EBITDA) ficou bem abaixo do orçado. Onde o dinheiro se perdeu?
 
-🔗 **Dashboard interativo no Tableau Public:** _LINK_TABLEAU_
+🔗 **Dashboard interativo no Tableau Public:** https://public.tableau.com/app/profile/miguel.amaral4501/viz/IndstriaPampaOradoxRealizado2025/OradoxRealizado
 
 ![Dashboard](images/dashboard.png)
 
