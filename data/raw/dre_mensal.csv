@@ -1,0 +1,793 @@
+ano,mes,data,unidade,grupo_dre,conta,ordem_conta,orcado,realizado
+2024,1,2024-01-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,4576000.0,4367648.56
+2024,1,2024-01-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-823680.0,-786585.55
+2024,1,2024-01-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-137280.0,-129617.04
+2024,1,2024-01-01,Unidade Sudeste,CMV,Matéria-prima,4,-1418560.0,-1323393.17
+2024,1,2024-01-01,Unidade Sudeste,CMV,Mão de obra direta,5,-411840.0,-377821.87
+2024,1,2024-01-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-274560.0,-268691.06
+2024,1,2024-01-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-160160.0,-150426.0
+2024,1,2024-01-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-274560.0,-263458.29
+2024,1,2024-01-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-251680.0,-256978.73
+2024,1,2024-01-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-114400.0,-115402.56
+2024,1,2024-01-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-91520.0,-90976.12
+2024,1,2024-01-01,Unidade Sul,Receita Bruta,Receita Bruta,1,2992000.0,3071196.09
+2024,1,2024-01-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-538560.0,-558564.1
+2024,1,2024-01-01,Unidade Sul,Deduções,Devoluções e descontos,3,-89760.0,-93239.69
+2024,1,2024-01-01,Unidade Sul,CMV,Matéria-prima,4,-927520.0,-920622.35
+2024,1,2024-01-01,Unidade Sul,CMV,Mão de obra direta,5,-269280.0,-277002.25
+2024,1,2024-01-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-179520.0,-183618.28
+2024,1,2024-01-01,Unidade Sul,Despesas Comerciais,Marketing,7,-104720.0,-129316.72
+2024,1,2024-01-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-179520.0,-181822.32
+2024,1,2024-01-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-164560.0,-170767.85
+2024,1,2024-01-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-74800.0,-71027.6
+2024,1,2024-01-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-59840.0,-59122.69
+2024,1,2024-01-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,1848000.0,1800287.56
+2024,1,2024-01-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-332640.0,-325302.23
+2024,1,2024-01-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-55440.0,-55967.37
+2024,1,2024-01-01,Unidade Nordeste,CMV,Matéria-prima,4,-572880.0,-548136.02
+2024,1,2024-01-01,Unidade Nordeste,CMV,Mão de obra direta,5,-166320.0,-166204.69
+2024,1,2024-01-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-110880.0,-110770.46
+2024,1,2024-01-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-64680.0,-67993.09
+2024,1,2024-01-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-110880.0,-107528.39
+2024,1,2024-01-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-101640.0,-101167.03
+2024,1,2024-01-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-46200.0,-46388.17
+2024,1,2024-01-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-36960.0,-37189.66
+2024,2,2024-02-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,4472000.0,4534229.16
+2024,2,2024-02-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-804960.0,-828877.07
+2024,2,2024-02-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-134160.0,-135682.95
+2024,2,2024-02-01,Unidade Sudeste,CMV,Matéria-prima,4,-1386320.0,-1420979.84
+2024,2,2024-02-01,Unidade Sudeste,CMV,Mão de obra direta,5,-402480.0,-414645.48
+2024,2,2024-02-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-268320.0,-268670.78
+2024,2,2024-02-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-156520.0,-145053.82
+2024,2,2024-02-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-268320.0,-275140.8
+2024,2,2024-02-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-245960.0,-249534.43
+2024,2,2024-02-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-111800.0,-115430.39
+2024,2,2024-02-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-89440.0,-83443.12
+2024,2,2024-02-01,Unidade Sul,Receita Bruta,Receita Bruta,1,2924000.0,2998103.35
+2024,2,2024-02-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-526320.0,-513620.27
+2024,2,2024-02-01,Unidade Sul,Deduções,Devoluções e descontos,3,-87720.0,-89842.02
+2024,2,2024-02-01,Unidade Sul,CMV,Matéria-prima,4,-906440.0,-883301.6
+2024,2,2024-02-01,Unidade Sul,CMV,Mão de obra direta,5,-263160.0,-279803.71
+2024,2,2024-02-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-175440.0,-178595.3
+2024,2,2024-02-01,Unidade Sul,Despesas Comerciais,Marketing,7,-102340.0,-120143.69
+2024,2,2024-02-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-175440.0,-180642.45
+2024,2,2024-02-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-160820.0,-164888.5
+2024,2,2024-02-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-73100.0,-74357.69
+2024,2,2024-02-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-58480.0,-61633.68
+2024,2,2024-02-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,1806000.0,1822721.83
+2024,2,2024-02-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-325080.0,-320598.22
+2024,2,2024-02-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-54180.0,-53384.73
+2024,2,2024-02-01,Unidade Nordeste,CMV,Matéria-prima,4,-559860.0,-554678.89
+2024,2,2024-02-01,Unidade Nordeste,CMV,Mão de obra direta,5,-162540.0,-165858.15
+2024,2,2024-02-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-108360.0,-111223.87
+2024,2,2024-02-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-63210.0,-61898.04
+2024,2,2024-02-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-108360.0,-109702.85
+2024,2,2024-02-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-99330.0,-103957.69
+2024,2,2024-02-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-45150.0,-42754.13
+2024,2,2024-02-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-36120.0,-35522.49
+2024,3,2024-03-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,4940000.0,5116143.01
+2024,3,2024-03-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-889200.0,-901270.91
+2024,3,2024-03-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-148200.0,-156669.89
+2024,3,2024-03-01,Unidade Sudeste,CMV,Matéria-prima,4,-1531400.0,-1572529.62
+2024,3,2024-03-01,Unidade Sudeste,CMV,Mão de obra direta,5,-444600.0,-459670.74
+2024,3,2024-03-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-296400.0,-308849.92
+2024,3,2024-03-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-172900.0,-175289.99
+2024,3,2024-03-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-296400.0,-304873.26
+2024,3,2024-03-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-271700.0,-284088.27
+2024,3,2024-03-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-123500.0,-122164.71
+2024,3,2024-03-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-98800.0,-102347.33
+2024,3,2024-03-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3230000.0,3351103.87
+2024,3,2024-03-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-581400.0,-600770.35
+2024,3,2024-03-01,Unidade Sul,Deduções,Devoluções e descontos,3,-96900.0,-103342.27
+2024,3,2024-03-01,Unidade Sul,CMV,Matéria-prima,4,-1001300.0,-1077222.28
+2024,3,2024-03-01,Unidade Sul,CMV,Mão de obra direta,5,-290700.0,-308592.38
+2024,3,2024-03-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-193800.0,-206657.31
+2024,3,2024-03-01,Unidade Sul,Despesas Comerciais,Marketing,7,-113050.0,-97375.84
+2024,3,2024-03-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-193800.0,-203517.23
+2024,3,2024-03-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-177650.0,-183683.4
+2024,3,2024-03-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-80750.0,-85259.42
+2024,3,2024-03-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-64600.0,-63786.05
+2024,3,2024-03-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,1995000.0,2027053.16
+2024,3,2024-03-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-359100.0,-373871.81
+2024,3,2024-03-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-59850.0,-60006.99
+2024,3,2024-03-01,Unidade Nordeste,CMV,Matéria-prima,4,-618450.0,-636767.04
+2024,3,2024-03-01,Unidade Nordeste,CMV,Mão de obra direta,5,-179550.0,-173686.69
+2024,3,2024-03-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-119700.0,-124369.47
+2024,3,2024-03-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-69825.0,-60835.16
+2024,3,2024-03-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-119700.0,-117623.89
+2024,3,2024-03-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-109725.0,-108696.58
+2024,3,2024-03-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-49875.0,-49134.74
+2024,3,2024-03-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-39900.0,-39899.32
+2024,4,2024-04-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5044000.0,4775776.29
+2024,4,2024-04-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-907920.0,-841117.36
+2024,4,2024-04-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-151320.0,-148508.05
+2024,4,2024-04-01,Unidade Sudeste,CMV,Matéria-prima,4,-1563640.0,-1480388.29
+2024,4,2024-04-01,Unidade Sudeste,CMV,Mão de obra direta,5,-453960.0,-424998.11
+2024,4,2024-04-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-302640.0,-293517.9
+2024,4,2024-04-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-176540.0,-173266.99
+2024,4,2024-04-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-302640.0,-291059.0
+2024,4,2024-04-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-277420.0,-274564.46
+2024,4,2024-04-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-126100.0,-133312.0
+2024,4,2024-04-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-100880.0,-101473.01
+2024,4,2024-04-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3298000.0,3359791.32
+2024,4,2024-04-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-593640.0,-582743.91
+2024,4,2024-04-01,Unidade Sul,Deduções,Devoluções e descontos,3,-98940.0,-98884.59
+2024,4,2024-04-01,Unidade Sul,CMV,Matéria-prima,4,-1022380.0,-1063403.73
+2024,4,2024-04-01,Unidade Sul,CMV,Mão de obra direta,5,-296820.0,-300286.26
+2024,4,2024-04-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-197880.0,-207443.29
+2024,4,2024-04-01,Unidade Sul,Despesas Comerciais,Marketing,7,-115430.0,-99368.75
+2024,4,2024-04-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-197880.0,-201096.84
+2024,4,2024-04-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-181390.0,-186030.55
+2024,4,2024-04-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-82450.0,-82670.27
+2024,4,2024-04-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-65960.0,-65188.81
+2024,4,2024-04-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2037000.0,2102264.21
+2024,4,2024-04-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-366660.0,-391913.77
+2024,4,2024-04-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-61110.0,-63665.34
+2024,4,2024-04-01,Unidade Nordeste,CMV,Matéria-prima,4,-631470.0,-672095.05
+2024,4,2024-04-01,Unidade Nordeste,CMV,Mão de obra direta,5,-183330.0,-194852.83
+2024,4,2024-04-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-122220.0,-125992.22
+2024,4,2024-04-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-71295.0,-72806.66
+2024,4,2024-04-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-122220.0,-129923.89
+2024,4,2024-04-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-112035.0,-107998.36
+2024,4,2024-04-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-50925.0,-49154.18
+2024,4,2024-04-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-40740.0,-40040.91
+2024,5,2024-05-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5200000.0,4948583.48
+2024,5,2024-05-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-936000.0,-887740.96
+2024,5,2024-05-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-156000.0,-150752.46
+2024,5,2024-05-01,Unidade Sudeste,CMV,Matéria-prima,4,-1612000.0,-1536299.89
+2024,5,2024-05-01,Unidade Sudeste,CMV,Mão de obra direta,5,-468000.0,-435482.37
+2024,5,2024-05-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-312000.0,-286500.7
+2024,5,2024-05-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-182000.0,-185156.31
+2024,5,2024-05-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-312000.0,-301072.62
+2024,5,2024-05-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-286000.0,-296108.95
+2024,5,2024-05-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-130000.0,-128916.61
+2024,5,2024-05-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-104000.0,-98506.51
+2024,5,2024-05-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3400000.0,3450169.76
+2024,5,2024-05-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-612000.0,-609884.9
+2024,5,2024-05-01,Unidade Sul,Deduções,Devoluções e descontos,3,-102000.0,-99867.49
+2024,5,2024-05-01,Unidade Sul,CMV,Matéria-prima,4,-1054000.0,-1094454.16
+2024,5,2024-05-01,Unidade Sul,CMV,Mão de obra direta,5,-306000.0,-302602.82
+2024,5,2024-05-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-204000.0,-212817.88
+2024,5,2024-05-01,Unidade Sul,Despesas Comerciais,Marketing,7,-119000.0,-108564.34
+2024,5,2024-05-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-204000.0,-208565.5
+2024,5,2024-05-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-187000.0,-190544.29
+2024,5,2024-05-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-85000.0,-86704.56
+2024,5,2024-05-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-68000.0,-66886.54
+2024,5,2024-05-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2100000.0,2158889.57
+2024,5,2024-05-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-378000.0,-374834.0
+2024,5,2024-05-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-63000.0,-62041.86
+2024,5,2024-05-01,Unidade Nordeste,CMV,Matéria-prima,4,-651000.0,-655354.58
+2024,5,2024-05-01,Unidade Nordeste,CMV,Mão de obra direta,5,-189000.0,-198493.97
+2024,5,2024-05-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-126000.0,-131780.83
+2024,5,2024-05-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-73500.0,-75019.29
+2024,5,2024-05-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-126000.0,-130371.79
+2024,5,2024-05-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-115500.0,-111923.45
+2024,5,2024-05-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-52500.0,-53437.22
+2024,5,2024-05-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-42000.0,-40677.84
+2024,6,2024-06-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5304000.0,5172858.01
+2024,6,2024-06-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-954720.0,-935246.57
+2024,6,2024-06-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-159120.0,-152458.96
+2024,6,2024-06-01,Unidade Sudeste,CMV,Matéria-prima,4,-1644240.0,-1555686.14
+2024,6,2024-06-01,Unidade Sudeste,CMV,Mão de obra direta,5,-477360.0,-468031.23
+2024,6,2024-06-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-318240.0,-316788.24
+2024,6,2024-06-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-185640.0,-180700.16
+2024,6,2024-06-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-318240.0,-304133.92
+2024,6,2024-06-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-291720.0,-291057.37
+2024,6,2024-06-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-132600.0,-137614.95
+2024,6,2024-06-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-106080.0,-103160.74
+2024,6,2024-06-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3468000.0,3533034.28
+2024,6,2024-06-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-624240.0,-625541.45
+2024,6,2024-06-01,Unidade Sul,Deduções,Devoluções e descontos,3,-104040.0,-105218.86
+2024,6,2024-06-01,Unidade Sul,CMV,Matéria-prima,4,-1075080.0,-1108774.89
+2024,6,2024-06-01,Unidade Sul,CMV,Mão de obra direta,5,-312120.0,-318693.31
+2024,6,2024-06-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-208080.0,-215508.08
+2024,6,2024-06-01,Unidade Sul,Despesas Comerciais,Marketing,7,-121380.0,-120664.65
+2024,6,2024-06-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-208080.0,-212091.15
+2024,6,2024-06-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-190740.0,-193989.64
+2024,6,2024-06-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-86700.0,-90672.87
+2024,6,2024-06-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-69360.0,-66450.19
+2024,6,2024-06-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2142000.0,2114738.7
+2024,6,2024-06-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-385560.0,-383086.09
+2024,6,2024-06-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-64260.0,-67324.11
+2024,6,2024-06-01,Unidade Nordeste,CMV,Matéria-prima,4,-664020.0,-663841.76
+2024,6,2024-06-01,Unidade Nordeste,CMV,Mão de obra direta,5,-192780.0,-199065.17
+2024,6,2024-06-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-128520.0,-124552.57
+2024,6,2024-06-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-74970.0,-73627.6
+2024,6,2024-06-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-128520.0,-131543.36
+2024,6,2024-06-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-117810.0,-123574.59
+2024,6,2024-06-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-53550.0,-53677.94
+2024,6,2024-06-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-42840.0,-43154.28
+2024,7,2024-07-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5200000.0,5291348.06
+2024,7,2024-07-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-936000.0,-972338.99
+2024,7,2024-07-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-156000.0,-161028.04
+2024,7,2024-07-01,Unidade Sudeste,CMV,Matéria-prima,4,-1612000.0,-1650249.81
+2024,7,2024-07-01,Unidade Sudeste,CMV,Mão de obra direta,5,-468000.0,-490883.89
+2024,7,2024-07-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-312000.0,-341180.74
+2024,7,2024-07-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-182000.0,-168382.41
+2024,7,2024-07-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-312000.0,-314260.61
+2024,7,2024-07-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-286000.0,-281687.7
+2024,7,2024-07-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-130000.0,-129960.61
+2024,7,2024-07-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-104000.0,-102532.33
+2024,7,2024-07-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3400000.0,3244943.21
+2024,7,2024-07-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-612000.0,-590184.93
+2024,7,2024-07-01,Unidade Sul,Deduções,Devoluções e descontos,3,-102000.0,-96106.57
+2024,7,2024-07-01,Unidade Sul,CMV,Matéria-prima,4,-1054000.0,-970001.99
+2024,7,2024-07-01,Unidade Sul,CMV,Mão de obra direta,5,-306000.0,-287498.31
+2024,7,2024-07-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-204000.0,-192019.71
+2024,7,2024-07-01,Unidade Sul,Despesas Comerciais,Marketing,7,-119000.0,-106005.56
+2024,7,2024-07-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-204000.0,-192918.16
+2024,7,2024-07-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-187000.0,-193602.84
+2024,7,2024-07-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-85000.0,-85934.18
+2024,7,2024-07-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-68000.0,-67193.18
+2024,7,2024-07-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2100000.0,2200506.4
+2024,7,2024-07-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-378000.0,-391395.67
+2024,7,2024-07-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-63000.0,-65386.67
+2024,7,2024-07-01,Unidade Nordeste,CMV,Matéria-prima,4,-651000.0,-670613.42
+2024,7,2024-07-01,Unidade Nordeste,CMV,Mão de obra direta,5,-189000.0,-199135.75
+2024,7,2024-07-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-126000.0,-134841.12
+2024,7,2024-07-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-73500.0,-64500.59
+2024,7,2024-07-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-126000.0,-130042.34
+2024,7,2024-07-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-115500.0,-123104.52
+2024,7,2024-07-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-52500.0,-50853.05
+2024,7,2024-07-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-42000.0,-42392.11
+2024,8,2024-08-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5356000.0,5384802.34
+2024,8,2024-08-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-964080.0,-969127.0
+2024,8,2024-08-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-160680.0,-160823.67
+2024,8,2024-08-01,Unidade Sudeste,CMV,Matéria-prima,4,-1660360.0,-1646410.29
+2024,8,2024-08-01,Unidade Sudeste,CMV,Mão de obra direta,5,-482040.0,-491260.82
+2024,8,2024-08-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-321360.0,-327338.03
+2024,8,2024-08-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-187460.0,-201285.63
+2024,8,2024-08-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-321360.0,-338800.76
+2024,8,2024-08-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-294580.0,-291796.21
+2024,8,2024-08-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-133900.0,-140322.82
+2024,8,2024-08-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-107120.0,-112433.34
+2024,8,2024-08-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3502000.0,3558629.98
+2024,8,2024-08-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-630360.0,-625939.07
+2024,8,2024-08-01,Unidade Sul,Deduções,Devoluções e descontos,3,-105060.0,-107130.33
+2024,8,2024-08-01,Unidade Sul,CMV,Matéria-prima,4,-1085620.0,-1070150.12
+2024,8,2024-08-01,Unidade Sul,CMV,Mão de obra direta,5,-315180.0,-322402.45
+2024,8,2024-08-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-210120.0,-212140.1
+2024,8,2024-08-01,Unidade Sul,Despesas Comerciais,Marketing,7,-122570.0,-130135.75
+2024,8,2024-08-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-210120.0,-214188.7
+2024,8,2024-08-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-192610.0,-181130.22
+2024,8,2024-08-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-87550.0,-88763.63
+2024,8,2024-08-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-70040.0,-71973.12
+2024,8,2024-08-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2163000.0,2072620.89
+2024,8,2024-08-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-389340.0,-379324.28
+2024,8,2024-08-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-64890.0,-59428.0
+2024,8,2024-08-01,Unidade Nordeste,CMV,Matéria-prima,4,-670530.0,-634283.12
+2024,8,2024-08-01,Unidade Nordeste,CMV,Mão de obra direta,5,-194670.0,-188070.86
+2024,8,2024-08-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-129780.0,-126057.04
+2024,8,2024-08-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-75705.0,-74865.44
+2024,8,2024-08-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-129780.0,-127583.96
+2024,8,2024-08-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-118965.0,-121929.05
+2024,8,2024-08-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-54075.0,-54267.04
+2024,8,2024-08-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-43260.0,-44008.79
+2024,9,2024-09-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5408000.0,5314815.35
+2024,9,2024-09-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-973440.0,-955778.17
+2024,9,2024-09-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-162240.0,-158366.76
+2024,9,2024-09-01,Unidade Sudeste,CMV,Matéria-prima,4,-1676480.0,-1694132.67
+2024,9,2024-09-01,Unidade Sudeste,CMV,Mão de obra direta,5,-486720.0,-480843.89
+2024,9,2024-09-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-324480.0,-326479.46
+2024,9,2024-09-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-189280.0,-183151.41
+2024,9,2024-09-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-324480.0,-310297.33
+2024,9,2024-09-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-297440.0,-302015.01
+2024,9,2024-09-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-135200.0,-137324.13
+2024,9,2024-09-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-108160.0,-107283.72
+2024,9,2024-09-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3536000.0,3345629.46
+2024,9,2024-09-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-636480.0,-590345.85
+2024,9,2024-09-01,Unidade Sul,Deduções,Devoluções e descontos,3,-106080.0,-102972.2
+2024,9,2024-09-01,Unidade Sul,CMV,Matéria-prima,4,-1096160.0,-1053409.93
+2024,9,2024-09-01,Unidade Sul,CMV,Mão de obra direta,5,-318240.0,-308587.45
+2024,9,2024-09-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-212160.0,-205165.43
+2024,9,2024-09-01,Unidade Sul,Despesas Comerciais,Marketing,7,-123760.0,-124724.88
+2024,9,2024-09-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-212160.0,-201487.24
+2024,9,2024-09-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-194480.0,-202004.34
+2024,9,2024-09-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-88400.0,-85855.76
+2024,9,2024-09-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-70720.0,-73465.86
+2024,9,2024-09-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2184000.0,2236132.67
+2024,9,2024-09-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-393120.0,-393813.86
+2024,9,2024-09-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-65520.0,-67374.97
+2024,9,2024-09-01,Unidade Nordeste,CMV,Matéria-prima,4,-677040.0,-700314.06
+2024,9,2024-09-01,Unidade Nordeste,CMV,Mão de obra direta,5,-196560.0,-203001.1
+2024,9,2024-09-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-131040.0,-133788.89
+2024,9,2024-09-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-76440.0,-68360.3
+2024,9,2024-09-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-131040.0,-131334.39
+2024,9,2024-09-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-120120.0,-118744.46
+2024,9,2024-09-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-54600.0,-53145.33
+2024,9,2024-09-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-43680.0,-45108.0
+2024,10,2024-10-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5564000.0,5644439.03
+2024,10,2024-10-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1001520.0,-982579.16
+2024,10,2024-10-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-166920.0,-171046.84
+2024,10,2024-10-01,Unidade Sudeste,CMV,Matéria-prima,4,-1724840.0,-1761956.8
+2024,10,2024-10-01,Unidade Sudeste,CMV,Mão de obra direta,5,-500760.0,-514421.52
+2024,10,2024-10-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-333840.0,-344945.57
+2024,10,2024-10-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-194740.0,-206742.89
+2024,10,2024-10-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-333840.0,-343574.88
+2024,10,2024-10-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-306020.0,-314699.08
+2024,10,2024-10-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-139100.0,-142599.49
+2024,10,2024-10-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-111280.0,-113693.21
+2024,10,2024-10-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3638000.0,3720921.33
+2024,10,2024-10-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-654840.0,-664945.73
+2024,10,2024-10-01,Unidade Sul,Deduções,Devoluções e descontos,3,-109140.0,-112425.42
+2024,10,2024-10-01,Unidade Sul,CMV,Matéria-prima,4,-1127780.0,-1160898.87
+2024,10,2024-10-01,Unidade Sul,CMV,Mão de obra direta,5,-327420.0,-328163.33
+2024,10,2024-10-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-218280.0,-220984.4
+2024,10,2024-10-01,Unidade Sul,Despesas Comerciais,Marketing,7,-127330.0,-112246.54
+2024,10,2024-10-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-218280.0,-219876.99
+2024,10,2024-10-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-200090.0,-204677.58
+2024,10,2024-10-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-90950.0,-91702.05
+2024,10,2024-10-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-72760.0,-70966.3
+2024,10,2024-10-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2247000.0,2267077.54
+2024,10,2024-10-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-404460.0,-407761.46
+2024,10,2024-10-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-67410.0,-67414.35
+2024,10,2024-10-01,Unidade Nordeste,CMV,Matéria-prima,4,-696570.0,-691358.03
+2024,10,2024-10-01,Unidade Nordeste,CMV,Mão de obra direta,5,-202230.0,-205286.71
+2024,10,2024-10-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-134820.0,-138861.48
+2024,10,2024-10-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-78645.0,-78895.69
+2024,10,2024-10-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-134820.0,-137588.7
+2024,10,2024-10-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-123585.0,-129560.69
+2024,10,2024-10-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-56175.0,-57614.13
+2024,10,2024-10-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-44940.0,-46249.21
+2024,11,2024-11-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5824000.0,5789248.72
+2024,11,2024-11-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1048320.0,-1076260.76
+2024,11,2024-11-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-174720.0,-173775.14
+2024,11,2024-11-01,Unidade Sudeste,CMV,Matéria-prima,4,-1805440.0,-1805689.83
+2024,11,2024-11-01,Unidade Sudeste,CMV,Mão de obra direta,5,-524160.0,-501528.55
+2024,11,2024-11-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-349440.0,-346108.01
+2024,11,2024-11-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-203840.0,-206693.38
+2024,11,2024-11-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-349440.0,-341225.16
+2024,11,2024-11-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-320320.0,-316374.06
+2024,11,2024-11-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-145600.0,-143122.37
+2024,11,2024-11-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-116480.0,-121750.11
+2024,11,2024-11-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3808000.0,3800408.6
+2024,11,2024-11-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-685440.0,-670820.72
+2024,11,2024-11-01,Unidade Sul,Deduções,Devoluções e descontos,3,-114240.0,-114897.47
+2024,11,2024-11-01,Unidade Sul,CMV,Matéria-prima,4,-1180480.0,-1157219.99
+2024,11,2024-11-01,Unidade Sul,CMV,Mão de obra direta,5,-342720.0,-352759.29
+2024,11,2024-11-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-228480.0,-225683.91
+2024,11,2024-11-01,Unidade Sul,Despesas Comerciais,Marketing,7,-133280.0,-135897.45
+2024,11,2024-11-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-228480.0,-224304.65
+2024,11,2024-11-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-209440.0,-210413.78
+2024,11,2024-11-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-95200.0,-97748.61
+2024,11,2024-11-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-76160.0,-75084.86
+2024,11,2024-11-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2352000.0,2461830.16
+2024,11,2024-11-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-423360.0,-456531.43
+2024,11,2024-11-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-70560.0,-73730.19
+2024,11,2024-11-01,Unidade Nordeste,CMV,Matéria-prima,4,-729120.0,-767562.86
+2024,11,2024-11-01,Unidade Nordeste,CMV,Mão de obra direta,5,-211680.0,-220354.41
+2024,11,2024-11-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-141120.0,-154626.8
+2024,11,2024-11-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-82320.0,-94944.93
+2024,11,2024-11-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-141120.0,-149807.95
+2024,11,2024-11-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-129360.0,-135078.03
+2024,11,2024-11-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-58800.0,-59349.6
+2024,11,2024-11-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-47040.0,-46614.24
+2024,12,2024-12-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,6136000.0,6373869.81
+2024,12,2024-12-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1104480.0,-1107185.66
+2024,12,2024-12-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-184080.0,-188628.8
+2024,12,2024-12-01,Unidade Sudeste,CMV,Matéria-prima,4,-1902160.0,-1973790.54
+2024,12,2024-12-01,Unidade Sudeste,CMV,Mão de obra direta,5,-552240.0,-556646.12
+2024,12,2024-12-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-368160.0,-391729.11
+2024,12,2024-12-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-214760.0,-227222.6
+2024,12,2024-12-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-368160.0,-380582.69
+2024,12,2024-12-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-337480.0,-336172.29
+2024,12,2024-12-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-153400.0,-150021.14
+2024,12,2024-12-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-122720.0,-122767.1
+2024,12,2024-12-01,Unidade Sul,Receita Bruta,Receita Bruta,1,4012000.0,4004635.96
+2024,12,2024-12-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-722160.0,-731415.03
+2024,12,2024-12-01,Unidade Sul,Deduções,Devoluções e descontos,3,-120360.0,-119665.97
+2024,12,2024-12-01,Unidade Sul,CMV,Matéria-prima,4,-1243720.0,-1263580.14
+2024,12,2024-12-01,Unidade Sul,CMV,Mão de obra direta,5,-361080.0,-344986.09
+2024,12,2024-12-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-240720.0,-236700.77
+2024,12,2024-12-01,Unidade Sul,Despesas Comerciais,Marketing,7,-140420.0,-138609.51
+2024,12,2024-12-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-240720.0,-254858.97
+2024,12,2024-12-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-220660.0,-211816.72
+2024,12,2024-12-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-100300.0,-106789.69
+2024,12,2024-12-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-80240.0,-81325.08
+2024,12,2024-12-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2478000.0,2585554.01
+2024,12,2024-12-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-446040.0,-460400.81
+2024,12,2024-12-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-74340.0,-78315.78
+2024,12,2024-12-01,Unidade Nordeste,CMV,Matéria-prima,4,-768180.0,-803089.6
+2024,12,2024-12-01,Unidade Nordeste,CMV,Mão de obra direta,5,-223020.0,-232519.35
+2024,12,2024-12-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-148680.0,-155374.68
+2024,12,2024-12-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-86730.0,-86816.03
+2024,12,2024-12-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-148680.0,-156747.52
+2024,12,2024-12-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-136290.0,-138103.5
+2024,12,2024-12-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-61950.0,-60286.05
+2024,12,2024-12-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-49560.0,-50117.91
+2025,1,2025-01-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,4942080.0,4976785.12
+2025,1,2025-01-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-889574.4,-864406.99
+2025,1,2025-01-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-148262.4,-153632.72
+2025,1,2025-01-01,Unidade Sudeste,CMV,Matéria-prima,4,-1532044.8,-1554361.91
+2025,1,2025-01-01,Unidade Sudeste,CMV,Mão de obra direta,5,-444787.2,-456369.61
+2025,1,2025-01-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-296524.8,-305939.28
+2025,1,2025-01-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-172972.8,-170459.97
+2025,1,2025-01-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-296524.8,-293732.44
+2025,1,2025-01-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-271814.4,-272647.65
+2025,1,2025-01-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-123552.0,-121879.61
+2025,1,2025-01-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-98841.6,-101175.87
+2025,1,2025-01-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3231360.0,3207813.71
+2025,1,2025-01-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-581644.8,-589313.05
+2025,1,2025-01-01,Unidade Sul,Deduções,Devoluções e descontos,3,-96940.8,-93305.24
+2025,1,2025-01-01,Unidade Sul,CMV,Matéria-prima,4,-1001721.6,-1005644.28
+2025,1,2025-01-01,Unidade Sul,CMV,Mão de obra direta,5,-290822.4,-291359.76
+2025,1,2025-01-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-193881.6,-197313.44
+2025,1,2025-01-01,Unidade Sul,Despesas Comerciais,Marketing,7,-113097.6,-120726.72
+2025,1,2025-01-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-193881.6,-192204.62
+2025,1,2025-01-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-177724.8,-181408.67
+2025,1,2025-01-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-80784.0,-81469.74
+2025,1,2025-01-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-64627.2,-68619.33
+2025,1,2025-01-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,1995840.0,2095090.32
+2025,1,2025-01-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-359251.2,-376645.08
+2025,1,2025-01-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-59875.2,-63664.15
+2025,1,2025-01-01,Unidade Nordeste,CMV,Matéria-prima,4,-618710.4,-661200.09
+2025,1,2025-01-01,Unidade Nordeste,CMV,Mão de obra direta,5,-179625.6,-186303.92
+2025,1,2025-01-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-119750.4,-123252.89
+2025,1,2025-01-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-69854.4,-76801.94
+2025,1,2025-01-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-119750.4,-124531.21
+2025,1,2025-01-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-109771.2,-107774.92
+2025,1,2025-01-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-49896.0,-49696.21
+2025,1,2025-01-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-39916.8,-38936.16
+2025,2,2025-02-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,4829760.0,4757438.2
+2025,2,2025-02-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-869356.8,-868381.4
+2025,2,2025-02-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-144892.8,-141281.87
+2025,2,2025-02-01,Unidade Sudeste,CMV,Matéria-prima,4,-1497225.6,-1475990.4
+2025,2,2025-02-01,Unidade Sudeste,CMV,Mão de obra direta,5,-434678.4,-420948.06
+2025,2,2025-02-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-289785.6,-285935.09
+2025,2,2025-02-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-169041.6,-175246.98
+2025,2,2025-02-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-289785.6,-277902.7
+2025,2,2025-02-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-265636.8,-263361.73
+2025,2,2025-02-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-120744.0,-120040.78
+2025,2,2025-02-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-96595.2,-98422.05
+2025,2,2025-02-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3157920.0,3194109.66
+2025,2,2025-02-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-568425.6,-566692.67
+2025,2,2025-02-01,Unidade Sul,Deduções,Devoluções e descontos,3,-94737.6,-97854.14
+2025,2,2025-02-01,Unidade Sul,CMV,Matéria-prima,4,-978955.2,-979952.92
+2025,2,2025-02-01,Unidade Sul,CMV,Mão de obra direta,5,-284212.8,-281014.9
+2025,2,2025-02-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-189475.2,-193580.55
+2025,2,2025-02-01,Unidade Sul,Despesas Comerciais,Marketing,7,-110527.2,-107664.91
+2025,2,2025-02-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-189475.2,-193385.21
+2025,2,2025-02-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-173685.6,-172674.83
+2025,2,2025-02-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-78948.0,-79832.36
+2025,2,2025-02-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-63158.4,-60218.52
+2025,2,2025-02-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,1950480.0,2048011.46
+2025,2,2025-02-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-351086.4,-370798.97
+2025,2,2025-02-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-58514.4,-60594.03
+2025,2,2025-02-01,Unidade Nordeste,CMV,Matéria-prima,4,-604648.8,-646344.94
+2025,2,2025-02-01,Unidade Nordeste,CMV,Mão de obra direta,5,-175543.2,-180544.13
+2025,2,2025-02-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-117028.8,-124735.21
+2025,2,2025-02-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-68266.8,-66290.83
+2025,2,2025-02-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-117028.8,-121553.31
+2025,2,2025-02-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-107276.4,-108366.38
+2025,2,2025-02-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-48762.0,-48423.95
+2025,2,2025-02-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-39009.6,-38649.56
+2025,3,2025-03-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5335200.0,5564366.04
+2025,3,2025-03-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-960336.0,-1032286.94
+2025,3,2025-03-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-160056.0,-164080.75
+2025,3,2025-03-01,Unidade Sudeste,CMV,Matéria-prima,4,-1653912.0,-1718192.41
+2025,3,2025-03-01,Unidade Sudeste,CMV,Mão de obra direta,5,-480168.0,-495674.98
+2025,3,2025-03-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-320112.0,-329606.49
+2025,3,2025-03-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-186732.0,-195201.3
+2025,3,2025-03-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-320112.0,-334017.31
+2025,3,2025-03-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-293436.0,-269135.29
+2025,3,2025-03-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-133380.0,-116947.13
+2025,3,2025-03-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-106704.0,-98362.67
+2025,3,2025-03-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3488400.0,3526908.18
+2025,3,2025-03-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-627912.0,-622092.91
+2025,3,2025-03-01,Unidade Sul,Deduções,Devoluções e descontos,3,-104652.0,-104636.05
+2025,3,2025-03-01,Unidade Sul,CMV,Matéria-prima,4,-1081404.0,-1133008.54
+2025,3,2025-03-01,Unidade Sul,CMV,Mão de obra direta,5,-313956.0,-323347.91
+2025,3,2025-03-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-209304.0,-218129.68
+2025,3,2025-03-01,Unidade Sul,Despesas Comerciais,Marketing,7,-122094.0,-121299.71
+2025,3,2025-03-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-209304.0,-206272.25
+2025,3,2025-03-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-191862.0,-178898.17
+2025,3,2025-03-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-87210.0,-79816.03
+2025,3,2025-03-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-69768.0,-63794.45
+2025,3,2025-03-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2154600.0,2295329.11
+2025,3,2025-03-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-387828.0,-416357.48
+2025,3,2025-03-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-64638.0,-69563.66
+2025,3,2025-03-01,Unidade Nordeste,CMV,Matéria-prima,4,-667926.0,-686963.47
+2025,3,2025-03-01,Unidade Nordeste,CMV,Mão de obra direta,5,-193914.0,-215730.38
+2025,3,2025-03-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-129276.0,-141682.48
+2025,3,2025-03-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-75411.0,-71472.77
+2025,3,2025-03-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-129276.0,-137919.71
+2025,3,2025-03-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-118503.0,-101670.98
+2025,3,2025-03-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-53865.0,-48532.65
+2025,3,2025-03-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-43092.0,-39244.03
+2025,4,2025-04-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5447520.0,5653022.69
+2025,4,2025-04-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-980553.6,-1018565.87
+2025,4,2025-04-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-163425.6,-168910.8
+2025,4,2025-04-01,Unidade Sudeste,CMV,Matéria-prima,4,-1688731.2,-2020470.74
+2025,4,2025-04-01,Unidade Sudeste,CMV,Mão de obra direta,5,-490276.8,-514244.47
+2025,4,2025-04-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-326851.2,-340643.22
+2025,4,2025-04-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-190663.2,-199542.36
+2025,4,2025-04-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-326851.2,-341407.89
+2025,4,2025-04-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-299613.6,-271532.53
+2025,4,2025-04-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-136188.0,-123136.27
+2025,4,2025-04-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-108950.4,-103683.72
+2025,4,2025-04-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3561840.0,3501709.59
+2025,4,2025-04-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-641131.2,-643021.69
+2025,4,2025-04-01,Unidade Sul,Deduções,Devoluções e descontos,3,-106855.2,-102378.55
+2025,4,2025-04-01,Unidade Sul,CMV,Matéria-prima,4,-1104170.4,-1340193.5
+2025,4,2025-04-01,Unidade Sul,CMV,Mão de obra direta,5,-320565.6,-315809.69
+2025,4,2025-04-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-213710.4,-212223.17
+2025,4,2025-04-01,Unidade Sul,Despesas Comerciais,Marketing,7,-124664.4,-127288.87
+2025,4,2025-04-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-213710.4,-212467.43
+2025,4,2025-04-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-195901.2,-170980.09
+2025,4,2025-04-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-89046.0,-84179.03
+2025,4,2025-04-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-71236.8,-63891.33
+2025,4,2025-04-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2199960.0,2359518.43
+2025,4,2025-04-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-395992.8,-441255.08
+2025,4,2025-04-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-65998.8,-69722.13
+2025,4,2025-04-01,Unidade Nordeste,CMV,Matéria-prima,4,-681987.6,-870951.7
+2025,4,2025-04-01,Unidade Nordeste,CMV,Mão de obra direta,5,-197996.4,-222017.0
+2025,4,2025-04-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-131997.6,-144762.54
+2025,4,2025-04-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-76998.6,-74301.94
+2025,4,2025-04-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-131997.6,-147942.18
+2025,4,2025-04-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-120997.8,-113363.36
+2025,4,2025-04-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-54999.0,-48921.9
+2025,4,2025-04-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-43999.2,-39696.28
+2025,5,2025-05-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5616000.0,5811986.24
+2025,5,2025-05-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1010880.0,-1060887.64
+2025,5,2025-05-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-168480.0,-172434.04
+2025,5,2025-05-01,Unidade Sudeste,CMV,Matéria-prima,4,-1740960.0,-2082813.86
+2025,5,2025-05-01,Unidade Sudeste,CMV,Mão de obra direta,5,-505440.0,-542022.91
+2025,5,2025-05-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-336960.0,-357469.09
+2025,5,2025-05-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-196560.0,-162896.14
+2025,5,2025-05-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-336960.0,-367301.65
+2025,5,2025-05-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-308880.0,-281293.04
+2025,5,2025-05-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-140400.0,-125597.96
+2025,5,2025-05-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-112320.0,-101025.4
+2025,5,2025-05-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3672000.0,3780310.16
+2025,5,2025-05-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-660960.0,-670448.11
+2025,5,2025-05-01,Unidade Sul,Deduções,Devoluções e descontos,3,-110160.0,-113520.31
+2025,5,2025-05-01,Unidade Sul,CMV,Matéria-prima,4,-1138320.0,-1385486.53
+2025,5,2025-05-01,Unidade Sul,CMV,Mão de obra direta,5,-330480.0,-350446.69
+2025,5,2025-05-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-220320.0,-226645.96
+2025,5,2025-05-01,Unidade Sul,Despesas Comerciais,Marketing,7,-128520.0,-131990.89
+2025,5,2025-05-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-220320.0,-230910.11
+2025,5,2025-05-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-201960.0,-181351.74
+2025,5,2025-05-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-91800.0,-87708.62
+2025,5,2025-05-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-73440.0,-68634.71
+2025,5,2025-05-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2268000.0,2367168.56
+2025,5,2025-05-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-408240.0,-424158.6
+2025,5,2025-05-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-68040.0,-69925.38
+2025,5,2025-05-01,Unidade Nordeste,CMV,Matéria-prima,4,-703080.0,-856873.99
+2025,5,2025-05-01,Unidade Nordeste,CMV,Mão de obra direta,5,-204120.0,-216485.28
+2025,5,2025-05-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-136080.0,-143950.92
+2025,5,2025-05-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-79380.0,-80507.13
+2025,5,2025-05-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-136080.0,-143007.65
+2025,5,2025-05-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-124740.0,-108679.1
+2025,5,2025-05-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-56700.0,-54412.8
+2025,5,2025-05-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-45360.0,-40221.91
+2025,6,2025-06-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5728320.0,5848663.75
+2025,6,2025-06-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1031097.6,-1027538.86
+2025,6,2025-06-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-171849.6,-178371.48
+2025,6,2025-06-01,Unidade Sudeste,CMV,Matéria-prima,4,-1775779.2,-2089249.52
+2025,6,2025-06-01,Unidade Sudeste,CMV,Mão de obra direta,5,-515548.8,-532832.98
+2025,6,2025-06-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-343699.2,-360500.27
+2025,6,2025-06-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-200491.2,-199221.47
+2025,6,2025-06-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-343699.2,-359497.42
+2025,6,2025-06-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-315057.6,-291002.4
+2025,6,2025-06-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-143208.0,-132296.98
+2025,6,2025-06-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-114566.4,-104802.72
+2025,6,2025-06-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3745440.0,3923040.68
+2025,6,2025-06-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-674179.2,-701874.21
+2025,6,2025-06-01,Unidade Sul,Deduções,Devoluções e descontos,3,-112363.2,-120083.62
+2025,6,2025-06-01,Unidade Sul,CMV,Matéria-prima,4,-1161086.4,-1371034.49
+2025,6,2025-06-01,Unidade Sul,CMV,Mão de obra direta,5,-337089.6,-367402.87
+2025,6,2025-06-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-224726.4,-242586.57
+2025,6,2025-06-01,Unidade Sul,Despesas Comerciais,Marketing,7,-131090.4,-121951.35
+2025,6,2025-06-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-224726.4,-237001.32
+2025,6,2025-06-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-205999.2,-189832.71
+2025,6,2025-06-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-93636.0,-85565.1
+2025,6,2025-06-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-74908.8,-66877.57
+2025,6,2025-06-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2313360.0,2449730.94
+2025,6,2025-06-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-416404.8,-448607.25
+2025,6,2025-06-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-69400.8,-73235.37
+2025,6,2025-06-01,Unidade Nordeste,CMV,Matéria-prima,4,-717141.6,-884551.32
+2025,6,2025-06-01,Unidade Nordeste,CMV,Mão de obra direta,5,-208202.4,-225934.89
+2025,6,2025-06-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-138801.6,-146560.24
+2025,6,2025-06-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-80967.6,-79010.3
+2025,6,2025-06-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-138801.6,-140633.72
+2025,6,2025-06-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-127234.8,-111627.78
+2025,6,2025-06-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-57834.0,-48738.5
+2025,6,2025-06-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-46267.2,-42222.43
+2025,7,2025-07-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5616000.0,5850750.0
+2025,7,2025-07-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1010880.0,-1039401.2
+2025,7,2025-07-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-168480.0,-173801.13
+2025,7,2025-07-01,Unidade Sudeste,CMV,Matéria-prima,4,-1740960.0,-2011569.07
+2025,7,2025-07-01,Unidade Sudeste,CMV,Mão de obra direta,5,-505440.0,-536531.2
+2025,7,2025-07-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-336960.0,-350175.89
+2025,7,2025-07-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-196560.0,-187516.98
+2025,7,2025-07-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-336960.0,-351732.31
+2025,7,2025-07-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-308880.0,-273213.53
+2025,7,2025-07-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-140400.0,-127852.8
+2025,7,2025-07-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-112320.0,-101470.72
+2025,7,2025-07-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3672000.0,3190782.13
+2025,7,2025-07-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-660960.0,-584575.57
+2025,7,2025-07-01,Unidade Sul,Deduções,Devoluções e descontos,3,-110160.0,-95778.74
+2025,7,2025-07-01,Unidade Sul,CMV,Matéria-prima,4,-1138320.0,-1116222.52
+2025,7,2025-07-01,Unidade Sul,CMV,Mão de obra direta,5,-330480.0,-296738.06
+2025,7,2025-07-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-220320.0,-196066.35
+2025,7,2025-07-01,Unidade Sul,Despesas Comerciais,Marketing,7,-128520.0,-131799.69
+2025,7,2025-07-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-220320.0,-187755.27
+2025,7,2025-07-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-201960.0,-177672.08
+2025,7,2025-07-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-91800.0,-82799.31
+2025,7,2025-07-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-73440.0,-67281.0
+2025,7,2025-07-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2268000.0,2321667.97
+2025,7,2025-07-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-408240.0,-436364.37
+2025,7,2025-07-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-68040.0,-68787.06
+2025,7,2025-07-01,Unidade Nordeste,CMV,Matéria-prima,4,-703080.0,-843615.84
+2025,7,2025-07-01,Unidade Nordeste,CMV,Mão de obra direta,5,-204120.0,-212010.55
+2025,7,2025-07-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-136080.0,-145174.06
+2025,7,2025-07-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-79380.0,-75076.3
+2025,7,2025-07-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-136080.0,-136816.41
+2025,7,2025-07-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-124740.0,-110539.74
+2025,7,2025-07-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-56700.0,-48782.41
+2025,7,2025-07-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-45360.0,-42701.39
+2025,8,2025-08-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5784480.0,5980988.64
+2025,8,2025-08-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1041206.4,-1075294.82
+2025,8,2025-08-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-173534.4,-177441.98
+2025,8,2025-08-01,Unidade Sudeste,CMV,Matéria-prima,4,-1793188.8,-2209534.71
+2025,8,2025-08-01,Unidade Sudeste,CMV,Mão de obra direta,5,-520603.2,-556624.74
+2025,8,2025-08-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-347068.8,-356641.48
+2025,8,2025-08-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-202456.8,-213487.46
+2025,8,2025-08-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-347068.8,-360082.57
+2025,8,2025-08-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-318146.4,-278464.06
+2025,8,2025-08-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-144612.0,-130228.01
+2025,8,2025-08-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-115689.6,-104519.59
+2025,8,2025-08-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3782160.0,3387102.61
+2025,8,2025-08-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-680788.8,-615648.3
+2025,8,2025-08-01,Unidade Sul,Deduções,Devoluções e descontos,3,-113464.8,-98743.29
+2025,8,2025-08-01,Unidade Sul,CMV,Matéria-prima,4,-1172469.6,-1201743.43
+2025,8,2025-08-01,Unidade Sul,CMV,Mão de obra direta,5,-340394.4,-309128.7
+2025,8,2025-08-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-226929.6,-199806.82
+2025,8,2025-08-01,Unidade Sul,Despesas Comerciais,Marketing,7,-132375.6,-143806.31
+2025,8,2025-08-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-226929.6,-200076.15
+2025,8,2025-08-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-208018.8,-182551.21
+2025,8,2025-08-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-94554.0,-84320.37
+2025,8,2025-08-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-75643.2,-66005.86
+2025,8,2025-08-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2336040.0,2424726.21
+2025,8,2025-08-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-420487.2,-453163.38
+2025,8,2025-08-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-70081.2,-73346.05
+2025,8,2025-08-01,Unidade Nordeste,CMV,Matéria-prima,4,-724172.4,-884699.49
+2025,8,2025-08-01,Unidade Nordeste,CMV,Mão de obra direta,5,-210243.6,-217649.24
+2025,8,2025-08-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-140162.4,-144969.12
+2025,8,2025-08-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-81761.4,-73502.81
+2025,8,2025-08-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-140162.4,-144425.57
+2025,8,2025-08-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-128482.2,-118177.02
+2025,8,2025-08-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-58401.0,-54687.82
+2025,8,2025-08-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-46720.8,-40126.01
+2025,9,2025-09-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,5840640.0,5573295.34
+2025,9,2025-09-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1051315.2,-1020973.29
+2025,9,2025-09-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-175219.2,-164956.16
+2025,9,2025-09-01,Unidade Sudeste,CMV,Matéria-prima,4,-1810598.4,-2020424.84
+2025,9,2025-09-01,Unidade Sudeste,CMV,Mão de obra direta,5,-525657.6,-513380.26
+2025,9,2025-09-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-350438.4,-345469.72
+2025,9,2025-09-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-204422.4,-200785.4
+2025,9,2025-09-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-350438.4,-335412.95
+2025,9,2025-09-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-321235.2,-280885.46
+2025,9,2025-09-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-146016.0,-127868.66
+2025,9,2025-09-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-116812.8,-104351.83
+2025,9,2025-09-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3818880.0,3173179.52
+2025,9,2025-09-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-687398.4,-549833.42
+2025,9,2025-09-01,Unidade Sul,Deduções,Devoluções e descontos,3,-114566.4,-94464.83
+2025,9,2025-09-01,Unidade Sul,CMV,Matéria-prima,4,-1183852.8,-1162932.7
+2025,9,2025-09-01,Unidade Sul,CMV,Mão de obra direta,5,-343699.2,-291235.36
+2025,9,2025-09-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-229132.8,-198467.23
+2025,9,2025-09-01,Unidade Sul,Despesas Comerciais,Marketing,7,-133660.8,-128806.49
+2025,9,2025-09-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-229132.8,-191091.98
+2025,9,2025-09-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-210038.4,-194484.12
+2025,9,2025-09-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-95472.0,-88582.66
+2025,9,2025-09-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-76377.6,-67166.34
+2025,9,2025-09-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2358720.0,2503101.27
+2025,9,2025-09-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-424569.6,-451286.25
+2025,9,2025-09-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-70761.6,-74032.82
+2025,9,2025-09-01,Unidade Nordeste,CMV,Matéria-prima,4,-731203.2,-896348.82
+2025,9,2025-09-01,Unidade Nordeste,CMV,Mão de obra direta,5,-212284.8,-225121.82
+2025,9,2025-09-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-141523.2,-148959.64
+2025,9,2025-09-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-82555.2,-82991.77
+2025,9,2025-09-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-141523.2,-149023.43
+2025,9,2025-09-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-129729.6,-119683.56
+2025,9,2025-09-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-58968.0,-53652.31
+2025,9,2025-09-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-47174.4,-42780.2
+2025,10,2025-10-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,6009120.0,6101006.27
+2025,10,2025-10-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1081641.6,-1082954.31
+2025,10,2025-10-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-180273.6,-184958.23
+2025,10,2025-10-01,Unidade Sudeste,CMV,Matéria-prima,4,-1862827.2,-1970903.64
+2025,10,2025-10-01,Unidade Sudeste,CMV,Mão de obra direta,5,-540820.8,-543867.97
+2025,10,2025-10-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-360547.2,-370432.82
+2025,10,2025-10-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-210319.2,-446001.8
+2025,10,2025-10-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-360547.2,-377431.25
+2025,10,2025-10-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-330501.6,-303639.04
+2025,10,2025-10-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-150228.0,-143568.96
+2025,10,2025-10-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-120182.4,-107481.14
+2025,10,2025-10-01,Unidade Sul,Receita Bruta,Receita Bruta,1,3929040.0,3348294.43
+2025,10,2025-10-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-707227.2,-615911.92
+2025,10,2025-10-01,Unidade Sul,Deduções,Devoluções e descontos,3,-117871.2,-101521.07
+2025,10,2025-10-01,Unidade Sul,CMV,Matéria-prima,4,-1218002.4,-1040308.24
+2025,10,2025-10-01,Unidade Sul,CMV,Mão de obra direta,5,-353613.6,-296706.02
+2025,10,2025-10-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-235742.4,-205176.48
+2025,10,2025-10-01,Unidade Sul,Despesas Comerciais,Marketing,7,-137516.4,-284150.66
+2025,10,2025-10-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-235742.4,-194414.67
+2025,10,2025-10-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-216097.2,-198725.59
+2025,10,2025-10-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-98226.0,-88078.92
+2025,10,2025-10-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-78580.8,-72545.68
+2025,10,2025-10-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2426760.0,2621097.55
+2025,10,2025-10-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-436816.8,-462555.66
+2025,10,2025-10-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-72802.8,-80466.78
+2025,10,2025-10-01,Unidade Nordeste,CMV,Matéria-prima,4,-752295.6,-802518.2
+2025,10,2025-10-01,Unidade Nordeste,CMV,Mão de obra direta,5,-218408.4,-240771.22
+2025,10,2025-10-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-145605.6,-158566.64
+2025,10,2025-10-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-84936.6,-168880.45
+2025,10,2025-10-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-145605.6,-156748.15
+2025,10,2025-10-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-133471.8,-115738.87
+2025,10,2025-10-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-60669.0,-53385.76
+2025,10,2025-10-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-48535.2,-44996.23
+2025,11,2025-11-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,6289920.0,6171472.68
+2025,11,2025-11-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1132185.6,-1075700.24
+2025,11,2025-11-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-188697.6,-182770.88
+2025,11,2025-11-01,Unidade Sudeste,CMV,Matéria-prima,4,-1949875.2,-1905570.19
+2025,11,2025-11-01,Unidade Sudeste,CMV,Mão de obra direta,5,-566092.8,-584098.33
+2025,11,2025-11-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-377395.2,-364524.81
+2025,11,2025-11-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-220147.2,-390880.37
+2025,11,2025-11-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-377395.2,-373921.01
+2025,11,2025-11-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-345945.6,-317898.08
+2025,11,2025-11-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-157248.0,-138093.89
+2025,11,2025-11-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-125798.4,-114262.9
+2025,11,2025-11-01,Unidade Sul,Receita Bruta,Receita Bruta,1,4112640.0,3634106.84
+2025,11,2025-11-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-740275.2,-647000.15
+2025,11,2025-11-01,Unidade Sul,Deduções,Devoluções e descontos,3,-123379.2,-107458.67
+2025,11,2025-11-01,Unidade Sul,CMV,Matéria-prima,4,-1274918.4,-1138335.12
+2025,11,2025-11-01,Unidade Sul,CMV,Mão de obra direta,5,-370137.6,-325555.23
+2025,11,2025-11-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-246758.4,-215263.39
+2025,11,2025-11-01,Unidade Sul,Despesas Comerciais,Marketing,7,-143942.4,-255933.07
+2025,11,2025-11-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-246758.4,-216463.31
+2025,11,2025-11-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-226195.2,-206142.06
+2025,11,2025-11-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-102816.0,-92744.03
+2025,11,2025-11-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-82252.8,-74767.48
+2025,11,2025-11-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2540160.0,2822453.66
+2025,11,2025-11-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-457228.8,-526762.24
+2025,11,2025-11-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-76204.8,-84527.21
+2025,11,2025-11-01,Unidade Nordeste,CMV,Matéria-prima,4,-787449.6,-877248.96
+2025,11,2025-11-01,Unidade Nordeste,CMV,Mão de obra direta,5,-228614.4,-262330.7
+2025,11,2025-11-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-152409.6,-167127.38
+2025,11,2025-11-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-88905.6,-174634.43
+2025,11,2025-11-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-152409.6,-175736.9
+2025,11,2025-11-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-139708.8,-126487.8
+2025,11,2025-11-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-63504.0,-55032.33
+2025,11,2025-11-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-50803.2,-43392.06
+2025,12,2025-12-01,Unidade Sudeste,Receita Bruta,Receita Bruta,1,6626880.0,6509925.98
+2025,12,2025-12-01,Unidade Sudeste,Deduções,Impostos sobre vendas,2,-1192838.4,-1172172.41
+2025,12,2025-12-01,Unidade Sudeste,Deduções,Devoluções e descontos,3,-198806.4,-192302.79
+2025,12,2025-12-01,Unidade Sudeste,CMV,Matéria-prima,4,-2054332.8,-1993014.59
+2025,12,2025-12-01,Unidade Sudeste,CMV,Mão de obra direta,5,-596419.2,-582088.14
+2025,12,2025-12-01,Unidade Sudeste,CMV,Custos indiretos de fabricação,6,-397612.8,-389864.56
+2025,12,2025-12-01,Unidade Sudeste,Despesas Comerciais,Marketing,7,-231940.8,-459286.65
+2025,12,2025-12-01,Unidade Sudeste,Despesas Comerciais,Comissões e frete,8,-397612.8,-379690.92
+2025,12,2025-12-01,Unidade Sudeste,Despesas Administrativas,Pessoal administrativo,9,-364478.4,-316512.15
+2025,12,2025-12-01,Unidade Sudeste,Despesas Administrativas,Serviços e sistemas,10,-165672.0,-146508.95
+2025,12,2025-12-01,Unidade Sudeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-132537.6,-119671.87
+2025,12,2025-12-01,Unidade Sul,Receita Bruta,Receita Bruta,1,4332960.0,3845747.37
+2025,12,2025-12-01,Unidade Sul,Deduções,Impostos sobre vendas,2,-779932.8,-680850.66
+2025,12,2025-12-01,Unidade Sul,Deduções,Devoluções e descontos,3,-129988.8,-113104.7
+2025,12,2025-12-01,Unidade Sul,CMV,Matéria-prima,4,-1343217.6,-1195675.79
+2025,12,2025-12-01,Unidade Sul,CMV,Mão de obra direta,5,-389966.4,-350595.21
+2025,12,2025-12-01,Unidade Sul,CMV,Custos indiretos de fabricação,6,-259977.6,-231700.61
+2025,12,2025-12-01,Unidade Sul,Despesas Comerciais,Marketing,7,-151653.6,-294488.87
+2025,12,2025-12-01,Unidade Sul,Despesas Comerciais,Comissões e frete,8,-259977.6,-233653.24
+2025,12,2025-12-01,Unidade Sul,Despesas Administrativas,Pessoal administrativo,9,-238312.8,-213584.01
+2025,12,2025-12-01,Unidade Sul,Despesas Administrativas,Serviços e sistemas,10,-108324.0,-96160.81
+2025,12,2025-12-01,Unidade Sul,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-86659.2,-76533.71
+2025,12,2025-12-01,Unidade Nordeste,Receita Bruta,Receita Bruta,1,2676240.0,2853270.53
+2025,12,2025-12-01,Unidade Nordeste,Deduções,Impostos sobre vendas,2,-481723.2,-508485.68
+2025,12,2025-12-01,Unidade Nordeste,Deduções,Devoluções e descontos,3,-80287.2,-86954.51
+2025,12,2025-12-01,Unidade Nordeste,CMV,Matéria-prima,4,-829634.4,-882727.96
+2025,12,2025-12-01,Unidade Nordeste,CMV,Mão de obra direta,5,-240861.6,-257054.7
+2025,12,2025-12-01,Unidade Nordeste,CMV,Custos indiretos de fabricação,6,-160574.4,-169136.75
+2025,12,2025-12-01,Unidade Nordeste,Despesas Comerciais,Marketing,7,-93668.4,-162410.26
+2025,12,2025-12-01,Unidade Nordeste,Despesas Comerciais,Comissões e frete,8,-160574.4,-170797.35
+2025,12,2025-12-01,Unidade Nordeste,Despesas Administrativas,Pessoal administrativo,9,-147193.2,-132384.37
+2025,12,2025-12-01,Unidade Nordeste,Despesas Administrativas,Serviços e sistemas,10,-66906.0,-60832.63
+2025,12,2025-12-01,Unidade Nordeste,Despesas Administrativas,"Ocupação (aluguel, energia)",11,-53524.8,-47764.34

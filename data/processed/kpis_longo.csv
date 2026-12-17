@@ -1,0 +1,433 @@
+ano,mes,data,unidade,valor,indicador,cenario
+2024,1,2024-01-01,Unidade Nordeste,1459920.0,Receita líquida,Orçado
+2024,1,2024-01-01,Unidade Sudeste,3615040.0,Receita líquida,Orçado
+2024,1,2024-01-01,Unidade Sul,2363680.0,Receita líquida,Orçado
+2024,2,2024-02-01,Unidade Nordeste,1426740.0,Receita líquida,Orçado
+2024,2,2024-02-01,Unidade Sudeste,3532880.0,Receita líquida,Orçado
+2024,2,2024-02-01,Unidade Sul,2309960.0,Receita líquida,Orçado
+2024,3,2024-03-01,Unidade Nordeste,1576050.0,Receita líquida,Orçado
+2024,3,2024-03-01,Unidade Sudeste,3902600.0,Receita líquida,Orçado
+2024,3,2024-03-01,Unidade Sul,2551700.0,Receita líquida,Orçado
+2024,4,2024-04-01,Unidade Nordeste,1609230.0,Receita líquida,Orçado
+2024,4,2024-04-01,Unidade Sudeste,3984760.0,Receita líquida,Orçado
+2024,4,2024-04-01,Unidade Sul,2605420.0,Receita líquida,Orçado
+2024,5,2024-05-01,Unidade Nordeste,1659000.0,Receita líquida,Orçado
+2024,5,2024-05-01,Unidade Sudeste,4108000.0,Receita líquida,Orçado
+2024,5,2024-05-01,Unidade Sul,2686000.0,Receita líquida,Orçado
+2024,6,2024-06-01,Unidade Nordeste,1692180.0,Receita líquida,Orçado
+2024,6,2024-06-01,Unidade Sudeste,4190160.0,Receita líquida,Orçado
+2024,6,2024-06-01,Unidade Sul,2739720.0,Receita líquida,Orçado
+2024,7,2024-07-01,Unidade Nordeste,1659000.0,Receita líquida,Orçado
+2024,7,2024-07-01,Unidade Sudeste,4108000.0,Receita líquida,Orçado
+2024,7,2024-07-01,Unidade Sul,2686000.0,Receita líquida,Orçado
+2024,8,2024-08-01,Unidade Nordeste,1708770.0,Receita líquida,Orçado
+2024,8,2024-08-01,Unidade Sudeste,4231240.0,Receita líquida,Orçado
+2024,8,2024-08-01,Unidade Sul,2766580.0,Receita líquida,Orçado
+2024,9,2024-09-01,Unidade Nordeste,1725360.0,Receita líquida,Orçado
+2024,9,2024-09-01,Unidade Sudeste,4272320.0,Receita líquida,Orçado
+2024,9,2024-09-01,Unidade Sul,2793440.0,Receita líquida,Orçado
+2024,10,2024-10-01,Unidade Nordeste,1775130.0,Receita líquida,Orçado
+2024,10,2024-10-01,Unidade Sudeste,4395560.0,Receita líquida,Orçado
+2024,10,2024-10-01,Unidade Sul,2874020.0,Receita líquida,Orçado
+2024,11,2024-11-01,Unidade Nordeste,1858080.0,Receita líquida,Orçado
+2024,11,2024-11-01,Unidade Sudeste,4600960.0,Receita líquida,Orçado
+2024,11,2024-11-01,Unidade Sul,3008320.0,Receita líquida,Orçado
+2024,12,2024-12-01,Unidade Nordeste,1957620.0,Receita líquida,Orçado
+2024,12,2024-12-01,Unidade Sudeste,4847440.0,Receita líquida,Orçado
+2024,12,2024-12-01,Unidade Sul,3169480.0,Receita líquida,Orçado
+2025,1,2025-01-01,Unidade Nordeste,1576713.6,Receita líquida,Orçado
+2025,1,2025-01-01,Unidade Sudeste,3904243.2,Receita líquida,Orçado
+2025,1,2025-01-01,Unidade Sul,2552774.4,Receita líquida,Orçado
+2025,2,2025-02-01,Unidade Nordeste,1540879.2,Receita líquida,Orçado
+2025,2,2025-02-01,Unidade Sudeste,3815510.4,Receita líquida,Orçado
+2025,2,2025-02-01,Unidade Sul,2494756.8,Receita líquida,Orçado
+2025,3,2025-03-01,Unidade Nordeste,1702134.0,Receita líquida,Orçado
+2025,3,2025-03-01,Unidade Sudeste,4214808.0,Receita líquida,Orçado
+2025,3,2025-03-01,Unidade Sul,2755836.0,Receita líquida,Orçado
+2025,4,2025-04-01,Unidade Nordeste,1737968.4,Receita líquida,Orçado
+2025,4,2025-04-01,Unidade Sudeste,4303540.8,Receita líquida,Orçado
+2025,4,2025-04-01,Unidade Sul,2813853.6,Receita líquida,Orçado
+2025,5,2025-05-01,Unidade Nordeste,1791720.0,Receita líquida,Orçado
+2025,5,2025-05-01,Unidade Sudeste,4436640.0,Receita líquida,Orçado
+2025,5,2025-05-01,Unidade Sul,2900880.0,Receita líquida,Orçado
+2025,6,2025-06-01,Unidade Nordeste,1827554.4,Receita líquida,Orçado
+2025,6,2025-06-01,Unidade Sudeste,4525372.8,Receita líquida,Orçado
+2025,6,2025-06-01,Unidade Sul,2958897.6,Receita líquida,Orçado
+2025,7,2025-07-01,Unidade Nordeste,1791720.0,Receita líquida,Orçado
+2025,7,2025-07-01,Unidade Sudeste,4436640.0,Receita líquida,Orçado
+2025,7,2025-07-01,Unidade Sul,2900880.0,Receita líquida,Orçado
+2025,8,2025-08-01,Unidade Nordeste,1845471.6,Receita líquida,Orçado
+2025,8,2025-08-01,Unidade Sudeste,4569739.2,Receita líquida,Orçado
+2025,8,2025-08-01,Unidade Sul,2987906.4,Receita líquida,Orçado
+2025,9,2025-09-01,Unidade Nordeste,1863388.8,Receita líquida,Orçado
+2025,9,2025-09-01,Unidade Sudeste,4614105.6,Receita líquida,Orçado
+2025,9,2025-09-01,Unidade Sul,3016915.2,Receita líquida,Orçado
+2025,10,2025-10-01,Unidade Nordeste,1917140.4,Receita líquida,Orçado
+2025,10,2025-10-01,Unidade Sudeste,4747204.8,Receita líquida,Orçado
+2025,10,2025-10-01,Unidade Sul,3103941.6,Receita líquida,Orçado
+2025,11,2025-11-01,Unidade Nordeste,2006726.4,Receita líquida,Orçado
+2025,11,2025-11-01,Unidade Sudeste,4969036.8,Receita líquida,Orçado
+2025,11,2025-11-01,Unidade Sul,3248985.6,Receita líquida,Orçado
+2025,12,2025-12-01,Unidade Nordeste,2114229.6,Receita líquida,Orçado
+2025,12,2025-12-01,Unidade Sudeste,5235235.2,Receita líquida,Orçado
+2025,12,2025-12-01,Unidade Sul,3423038.4,Receita líquida,Orçado
+2024,1,2024-01-01,Unidade Nordeste,1419017.96,Receita líquida,Realizado
+2024,1,2024-01-01,Unidade Sudeste,3451445.9699999997,Receita líquida,Realizado
+2024,1,2024-01-01,Unidade Sul,2419392.3,Receita líquida,Realizado
+2024,2,2024-02-01,Unidade Nordeste,1448738.8800000001,Receita líquida,Realizado
+2024,2,2024-02-01,Unidade Sudeste,3569669.14,Receita líquida,Realizado
+2024,2,2024-02-01,Unidade Sul,2394641.06,Receita líquida,Realizado
+2024,3,2024-03-01,Unidade Nordeste,1593174.3599999999,Receita líquida,Realizado
+2024,3,2024-03-01,Unidade Sudeste,4058202.21,Receita líquida,Realizado
+2024,3,2024-03-01,Unidade Sul,2646991.25,Receita líquida,Realizado
+2024,4,2024-04-01,Unidade Nordeste,1646685.1,Receita líquida,Realizado
+2024,4,2024-04-01,Unidade Sudeste,3786150.88,Receita líquida,Realizado
+2024,4,2024-04-01,Unidade Sul,2678162.82,Receita líquida,Realizado
+2024,5,2024-05-01,Unidade Nordeste,1722013.71,Receita líquida,Realizado
+2024,5,2024-05-01,Unidade Sudeste,3910090.0600000005,Receita líquida,Realizado
+2024,5,2024-05-01,Unidade Sul,2740417.3699999996,Receita líquida,Realizado
+2024,6,2024-06-01,Unidade Nordeste,1664328.5000000002,Receita líquida,Realizado
+2024,6,2024-06-01,Unidade Sudeste,4085152.4799999995,Receita líquida,Realizado
+2024,6,2024-06-01,Unidade Sul,2802273.9699999997,Receita líquida,Realizado
+2024,7,2024-07-01,Unidade Nordeste,1743724.06,Receita líquida,Realizado
+2024,7,2024-07-01,Unidade Sudeste,4157981.0299999993,Receita líquida,Realizado
+2024,7,2024-07-01,Unidade Sul,2558651.71,Receita líquida,Realizado
+2024,8,2024-08-01,Unidade Nordeste,1633868.6099999999,Receita líquida,Realizado
+2024,8,2024-08-01,Unidade Sudeste,4254851.67,Receita líquida,Realizado
+2024,8,2024-08-01,Unidade Sul,2825560.58,Receita líquida,Realizado
+2024,9,2024-09-01,Unidade Nordeste,1774943.8399999999,Receita líquida,Realizado
+2024,9,2024-09-01,Unidade Sudeste,4200670.42,Receita líquida,Realizado
+2024,9,2024-09-01,Unidade Sul,2652311.41,Receita líquida,Realizado
+2024,10,2024-10-01,Unidade Nordeste,1791901.73,Receita líquida,Realizado
+2024,10,2024-10-01,Unidade Sudeste,4490813.03,Receita líquida,Realizado
+2024,10,2024-10-01,Unidade Sul,2943550.18,Receita líquida,Realizado
+2024,11,2024-11-01,Unidade Nordeste,1931568.54,Receita líquida,Realizado
+2024,11,2024-11-01,Unidade Sudeste,4539212.82,Receita líquida,Realizado
+2024,11,2024-11-01,Unidade Sul,3014690.41,Receita líquida,Realizado
+2024,12,2024-12-01,Unidade Nordeste,2046837.42,Receita líquida,Realizado
+2024,12,2024-12-01,Unidade Sudeste,5078055.35,Receita líquida,Realizado
+2024,12,2024-12-01,Unidade Sul,3153554.96,Receita líquida,Realizado
+2025,1,2025-01-01,Unidade Nordeste,1654781.09,Receita líquida,Realizado
+2025,1,2025-01-01,Unidade Sudeste,3958745.41,Receita líquida,Realizado
+2025,1,2025-01-01,Unidade Sul,2525195.42,Receita líquida,Realizado
+2025,2,2025-02-01,Unidade Nordeste,1616618.46,Receita líquida,Realizado
+2025,2,2025-02-01,Unidade Sudeste,3747774.93,Receita líquida,Realizado
+2025,2,2025-02-01,Unidade Sul,2529562.85,Receita líquida,Realizado
+2025,3,2025-03-01,Unidade Nordeste,1809407.9699999997,Receita líquida,Realizado
+2025,3,2025-03-01,Unidade Sudeste,4367998.35,Receita líquida,Realizado
+2025,3,2025-03-01,Unidade Sul,2800179.22,Receita líquida,Realizado
+2025,4,2025-04-01,Unidade Nordeste,1848541.2200000002,Receita líquida,Realizado
+2025,4,2025-04-01,Unidade Sudeste,4465546.0200000005,Receita líquida,Realizado
+2025,4,2025-04-01,Unidade Sul,2756309.3499999996,Receita líquida,Realizado
+2025,5,2025-05-01,Unidade Nordeste,1873084.58,Receita líquida,Realizado
+2025,5,2025-05-01,Unidade Sudeste,4578664.5600000005,Receita líquida,Realizado
+2025,5,2025-05-01,Unidade Sul,2996341.74,Receita líquida,Realizado
+2025,6,2025-06-01,Unidade Nordeste,1927888.3199999998,Receita líquida,Realizado
+2025,6,2025-06-01,Unidade Sudeste,4642753.41,Receita líquida,Realizado
+2025,6,2025-06-01,Unidade Sul,3101082.85,Receita líquida,Realizado
+2025,7,2025-07-01,Unidade Nordeste,1816516.5400000003,Receita líquida,Realizado
+2025,7,2025-07-01,Unidade Sudeste,4637547.67,Receita líquida,Realizado
+2025,7,2025-07-01,Unidade Sul,2510427.82,Receita líquida,Realizado
+2025,8,2025-08-01,Unidade Nordeste,1898216.7799999998,Receita líquida,Realizado
+2025,8,2025-08-01,Unidade Sudeste,4728251.84,Receita líquida,Realizado
+2025,8,2025-08-01,Unidade Sul,2672711.0199999996,Receita líquida,Realizado
+2025,9,2025-09-01,Unidade Nordeste,1977782.2,Receita líquida,Realizado
+2025,9,2025-09-01,Unidade Sudeste,4387365.89,Receita líquida,Realizado
+2025,9,2025-09-01,Unidade Sul,2528881.27,Receita líquida,Realizado
+2025,10,2025-10-01,Unidade Nordeste,2078075.1099999999,Receita líquida,Realizado
+2025,10,2025-10-01,Unidade Sudeste,4833093.7299999995,Receita líquida,Realizado
+2025,10,2025-10-01,Unidade Sul,2630861.4400000004,Receita líquida,Realizado
+2025,11,2025-11-01,Unidade Nordeste,2211164.21,Receita líquida,Realizado
+2025,11,2025-11-01,Unidade Sudeste,4913001.56,Receita líquida,Realizado
+2025,11,2025-11-01,Unidade Sul,2879648.0199999996,Receita líquida,Realizado
+2025,12,2025-12-01,Unidade Nordeste,2257830.34,Receita líquida,Realizado
+2025,12,2025-12-01,Unidade Sudeste,5145450.78,Receita líquida,Realizado
+2025,12,2025-12-01,Unidade Sul,3051792.0100000002,Receita líquida,Realizado
+2024,1,2024-01-01,Unidade Nordeste,609840.0,Lucro bruto,Orçado
+2024,1,2024-01-01,Unidade Sudeste,1510080.0,Lucro bruto,Orçado
+2024,1,2024-01-01,Unidade Sul,987360.0,Lucro bruto,Orçado
+2024,2,2024-02-01,Unidade Nordeste,595980.0,Lucro bruto,Orçado
+2024,2,2024-02-01,Unidade Sudeste,1475760.0,Lucro bruto,Orçado
+2024,2,2024-02-01,Unidade Sul,964920.0,Lucro bruto,Orçado
+2024,3,2024-03-01,Unidade Nordeste,658350.0,Lucro bruto,Orçado
+2024,3,2024-03-01,Unidade Sudeste,1630200.0,Lucro bruto,Orçado
+2024,3,2024-03-01,Unidade Sul,1065900.0,Lucro bruto,Orçado
+2024,4,2024-04-01,Unidade Nordeste,672210.0,Lucro bruto,Orçado
+2024,4,2024-04-01,Unidade Sudeste,1664520.0,Lucro bruto,Orçado
+2024,4,2024-04-01,Unidade Sul,1088340.0,Lucro bruto,Orçado
+2024,5,2024-05-01,Unidade Nordeste,693000.0,Lucro bruto,Orçado
+2024,5,2024-05-01,Unidade Sudeste,1716000.0,Lucro bruto,Orçado
+2024,5,2024-05-01,Unidade Sul,1122000.0,Lucro bruto,Orçado
+2024,6,2024-06-01,Unidade Nordeste,706860.0,Lucro bruto,Orçado
+2024,6,2024-06-01,Unidade Sudeste,1750320.0,Lucro bruto,Orçado
+2024,6,2024-06-01,Unidade Sul,1144440.0,Lucro bruto,Orçado
+2024,7,2024-07-01,Unidade Nordeste,693000.0,Lucro bruto,Orçado
+2024,7,2024-07-01,Unidade Sudeste,1716000.0,Lucro bruto,Orçado
+2024,7,2024-07-01,Unidade Sul,1122000.0,Lucro bruto,Orçado
+2024,8,2024-08-01,Unidade Nordeste,713790.0,Lucro bruto,Orçado
+2024,8,2024-08-01,Unidade Sudeste,1767480.0,Lucro bruto,Orçado
+2024,8,2024-08-01,Unidade Sul,1155660.0,Lucro bruto,Orçado
+2024,9,2024-09-01,Unidade Nordeste,720720.0,Lucro bruto,Orçado
+2024,9,2024-09-01,Unidade Sudeste,1784640.0,Lucro bruto,Orçado
+2024,9,2024-09-01,Unidade Sul,1166880.0,Lucro bruto,Orçado
+2024,10,2024-10-01,Unidade Nordeste,741510.0,Lucro bruto,Orçado
+2024,10,2024-10-01,Unidade Sudeste,1836120.0,Lucro bruto,Orçado
+2024,10,2024-10-01,Unidade Sul,1200540.0,Lucro bruto,Orçado
+2024,11,2024-11-01,Unidade Nordeste,776160.0,Lucro bruto,Orçado
+2024,11,2024-11-01,Unidade Sudeste,1921920.0,Lucro bruto,Orçado
+2024,11,2024-11-01,Unidade Sul,1256640.0,Lucro bruto,Orçado
+2024,12,2024-12-01,Unidade Nordeste,817740.0,Lucro bruto,Orçado
+2024,12,2024-12-01,Unidade Sudeste,2024880.0,Lucro bruto,Orçado
+2024,12,2024-12-01,Unidade Sul,1323960.0,Lucro bruto,Orçado
+2025,1,2025-01-01,Unidade Nordeste,658627.2000000001,Lucro bruto,Orçado
+2025,1,2025-01-01,Unidade Sudeste,1630886.4000000004,Lucro bruto,Orçado
+2025,1,2025-01-01,Unidade Sul,1066348.7999999998,Lucro bruto,Orçado
+2025,2,2025-02-01,Unidade Nordeste,643658.3999999999,Lucro bruto,Orçado
+2025,2,2025-02-01,Unidade Sudeste,1593820.7999999998,Lucro bruto,Orçado
+2025,2,2025-02-01,Unidade Sul,1042113.5999999999,Lucro bruto,Orçado
+2025,3,2025-03-01,Unidade Nordeste,711018.0,Lucro bruto,Orçado
+2025,3,2025-03-01,Unidade Sudeste,1760616.0,Lucro bruto,Orçado
+2025,3,2025-03-01,Unidade Sul,1151172.0,Lucro bruto,Orçado
+2025,4,2025-04-01,Unidade Nordeste,725986.7999999999,Lucro bruto,Orçado
+2025,4,2025-04-01,Unidade Sudeste,1797681.5999999996,Lucro bruto,Orçado
+2025,4,2025-04-01,Unidade Sul,1175407.2000000002,Lucro bruto,Orçado
+2025,5,2025-05-01,Unidade Nordeste,748440.0,Lucro bruto,Orçado
+2025,5,2025-05-01,Unidade Sudeste,1853280.0,Lucro bruto,Orçado
+2025,5,2025-05-01,Unidade Sul,1211760.0,Lucro bruto,Orçado
+2025,6,2025-06-01,Unidade Nordeste,763408.7999999998,Lucro bruto,Orçado
+2025,6,2025-06-01,Unidade Sudeste,1890345.5999999996,Lucro bruto,Orçado
+2025,6,2025-06-01,Unidade Sul,1235995.2000000002,Lucro bruto,Orçado
+2025,7,2025-07-01,Unidade Nordeste,748440.0,Lucro bruto,Orçado
+2025,7,2025-07-01,Unidade Sudeste,1853280.0,Lucro bruto,Orçado
+2025,7,2025-07-01,Unidade Sul,1211760.0,Lucro bruto,Orçado
+2025,8,2025-08-01,Unidade Nordeste,770893.2000000002,Lucro bruto,Orçado
+2025,8,2025-08-01,Unidade Sudeste,1908878.4000000004,Lucro bruto,Orçado
+2025,8,2025-08-01,Unidade Sul,1248112.7999999998,Lucro bruto,Orçado
+2025,9,2025-09-01,Unidade Nordeste,778377.6000000001,Lucro bruto,Orçado
+2025,9,2025-09-01,Unidade Sudeste,1927411.1999999997,Lucro bruto,Orçado
+2025,9,2025-09-01,Unidade Sul,1260230.4000000001,Lucro bruto,Orçado
+2025,10,2025-10-01,Unidade Nordeste,800830.7999999998,Lucro bruto,Orçado
+2025,10,2025-10-01,Unidade Sudeste,1983009.5999999996,Lucro bruto,Orçado
+2025,10,2025-10-01,Unidade Sul,1296583.2000000002,Lucro bruto,Orçado
+2025,11,2025-11-01,Unidade Nordeste,838252.7999999998,Lucro bruto,Orçado
+2025,11,2025-11-01,Unidade Sudeste,2075673.5999999996,Lucro bruto,Orçado
+2025,11,2025-11-01,Unidade Sul,1357171.2000000002,Lucro bruto,Orçado
+2025,12,2025-12-01,Unidade Nordeste,883159.2000000002,Lucro bruto,Orçado
+2025,12,2025-12-01,Unidade Sudeste,2186870.4000000004,Lucro bruto,Orçado
+2025,12,2025-12-01,Unidade Sul,1429876.7999999998,Lucro bruto,Orçado
+2024,1,2024-01-01,Unidade Nordeste,593906.7899999999,Lucro bruto,Realizado
+2024,1,2024-01-01,Unidade Sudeste,1481539.8699999999,Lucro bruto,Realizado
+2024,1,2024-01-01,Unidade Sul,1038149.4199999999,Lucro bruto,Realizado
+2024,2,2024-02-01,Unidade Nordeste,616977.9700000001,Lucro bruto,Realizado
+2024,2,2024-02-01,Unidade Sudeste,1465373.04,Lucro bruto,Realizado
+2024,2,2024-02-01,Unidade Sul,1052940.4500000002,Lucro bruto,Realizado
+2024,3,2024-03-01,Unidade Nordeste,658351.1599999998,Lucro bruto,Realizado
+2024,3,2024-03-01,Unidade Sudeste,1717151.9299999997,Lucro bruto,Realizado
+2024,3,2024-03-01,Unidade Sul,1054519.28,Lucro bruto,Realizado
+2024,4,2024-04-01,Unidade Nordeste,653745.0,Lucro bruto,Realizado
+2024,4,2024-04-01,Unidade Sudeste,1587246.58,Lucro bruto,Realizado
+2024,4,2024-04-01,Unidade Sul,1107029.5399999998,Lucro bruto,Realizado
+2024,5,2024-05-01,Unidade Nordeste,736384.3300000001,Lucro bruto,Realizado
+2024,5,2024-05-01,Unidade Sudeste,1651807.1000000006,Lucro bruto,Realizado
+2024,5,2024-05-01,Unidade Sul,1130542.5099999998,Lucro bruto,Realizado
+2024,6,2024-06-01,Unidade Nordeste,676869.0000000002,Lucro bruto,Realizado
+2024,6,2024-06-01,Unidade Sudeste,1744646.8699999996,Lucro bruto,Realizado
+2024,6,2024-06-01,Unidade Sul,1159297.69,Lucro bruto,Realizado
+2024,7,2024-07-01,Unidade Nordeste,739133.77,Lucro bruto,Realizado
+2024,7,2024-07-01,Unidade Sudeste,1675666.5899999994,Lucro bruto,Realizado
+2024,7,2024-07-01,Unidade Sul,1109131.7,Lucro bruto,Realizado
+2024,8,2024-08-01,Unidade Nordeste,685457.5899999999,Lucro bruto,Realizado
+2024,8,2024-08-01,Unidade Sudeste,1789842.5299999998,Lucro bruto,Realizado
+2024,8,2024-08-01,Unidade Sul,1220867.91,Lucro bruto,Realizado
+2024,9,2024-09-01,Unidade Nordeste,737839.7899999998,Lucro bruto,Realizado
+2024,9,2024-09-01,Unidade Sudeste,1699214.4,Lucro bruto,Realizado
+2024,9,2024-09-01,Unidade Sul,1085148.6,Lucro bruto,Realizado
+2024,10,2024-10-01,Unidade Nordeste,756395.51,Lucro bruto,Realizado
+2024,10,2024-10-01,Unidade Sudeste,1869489.1400000001,Lucro bruto,Realizado
+2024,10,2024-10-01,Unidade Sul,1233503.58,Lucro bruto,Realizado
+2024,11,2024-11-01,Unidade Nordeste,789024.47,Lucro bruto,Realizado
+2024,11,2024-11-01,Unidade Sudeste,1885886.4300000002,Lucro bruto,Realizado
+2024,11,2024-11-01,Unidade Sul,1279027.2200000002,Lucro bruto,Realizado
+2024,12,2024-12-01,Unidade Nordeste,855853.79,Lucro bruto,Realizado
+2024,12,2024-12-01,Unidade Sudeste,2155889.5799999996,Lucro bruto,Realizado
+2024,12,2024-12-01,Unidade Sul,1308287.96,Lucro bruto,Realizado
+2025,1,2025-01-01,Unidade Nordeste,684024.1900000001,Lucro bruto,Realizado
+2025,1,2025-01-01,Unidade Sudeste,1642074.6100000003,Lucro bruto,Realizado
+2025,1,2025-01-01,Unidade Sul,1030877.94,Lucro bruto,Realizado
+2025,2,2025-02-01,Unidade Nordeste,664994.18,Lucro bruto,Realizado
+2025,2,2025-02-01,Unidade Sudeste,1564901.3800000004,Lucro bruto,Realizado
+2025,2,2025-02-01,Unidade Sul,1075014.48,Lucro bruto,Realizado
+2025,3,2025-03-01,Unidade Nordeste,765031.6399999998,Lucro bruto,Realizado
+2025,3,2025-03-01,Unidade Sudeste,1824524.4699999997,Lucro bruto,Realizado
+2025,3,2025-03-01,Unidade Sul,1125693.0900000003,Lucro bruto,Realizado
+2025,4,2025-04-01,Unidade Nordeste,610809.9800000002,Lucro bruto,Realizado
+2025,4,2025-04-01,Unidade Sudeste,1590187.5900000008,Lucro bruto,Realizado
+2025,4,2025-04-01,Unidade Sul,888082.9899999995,Lucro bruto,Realizado
+2025,5,2025-05-01,Unidade Nordeste,655774.3900000001,Lucro bruto,Realizado
+2025,5,2025-05-01,Unidade Sudeste,1596358.7000000002,Lucro bruto,Realizado
+2025,5,2025-05-01,Unidade Sul,1033762.5600000003,Lucro bruto,Realizado
+2025,6,2025-06-01,Unidade Nordeste,670841.8699999999,Lucro bruto,Realizado
+2025,6,2025-06-01,Unidade Sudeste,1660170.6400000001,Lucro bruto,Realizado
+2025,6,2025-06-01,Unidade Sul,1120058.9200000002,Lucro bruto,Realizado
+2025,7,2025-07-01,Unidade Nordeste,615716.0900000003,Lucro bruto,Realizado
+2025,7,2025-07-01,Unidade Sudeste,1739271.5099999998,Lucro bruto,Realizado
+2025,7,2025-07-01,Unidade Sul,901400.8899999999,Lucro bruto,Realizado
+2025,8,2025-08-01,Unidade Nordeste,650898.9299999997,Lucro bruto,Realizado
+2025,8,2025-08-01,Unidade Sudeste,1605450.9100000001,Lucro bruto,Realizado
+2025,8,2025-08-01,Unidade Sul,962032.0699999996,Lucro bruto,Realizado
+2025,9,2025-09-01,Unidade Nordeste,707351.9199999999,Lucro bruto,Realizado
+2025,9,2025-09-01,Unidade Sudeste,1508091.0699999994,Lucro bruto,Realizado
+2025,9,2025-09-01,Unidade Sul,876245.98,Lucro bruto,Realizado
+2025,10,2025-10-01,Unidade Nordeste,876219.0499999998,Lucro bruto,Realizado
+2025,10,2025-10-01,Unidade Sudeste,1947889.2999999998,Lucro bruto,Realizado
+2025,10,2025-10-01,Unidade Sul,1088670.7000000004,Lucro bruto,Realizado
+2025,11,2025-11-01,Unidade Nordeste,904457.1699999999,Lucro bruto,Realizado
+2025,11,2025-11-01,Unidade Sudeste,2058808.2299999995,Lucro bruto,Realizado
+2025,11,2025-11-01,Unidade Sul,1200494.2799999993,Lucro bruto,Realizado
+2025,12,2025-12-01,Unidade Nordeste,948910.9299999999,Lucro bruto,Realizado
+2025,12,2025-12-01,Unidade Sudeste,2180483.49,Lucro bruto,Realizado
+2025,12,2025-12-01,Unidade Sul,1273820.4000000001,Lucro bruto,Realizado
+2024,1,2024-01-01,Unidade Nordeste,249480.0,EBITDA,Orçado
+2024,1,2024-01-01,Unidade Sudeste,617760.0,EBITDA,Orçado
+2024,1,2024-01-01,Unidade Sul,403920.0,EBITDA,Orçado
+2024,2,2024-02-01,Unidade Nordeste,243810.0,EBITDA,Orçado
+2024,2,2024-02-01,Unidade Sudeste,603720.0,EBITDA,Orçado
+2024,2,2024-02-01,Unidade Sul,394740.0,EBITDA,Orçado
+2024,3,2024-03-01,Unidade Nordeste,269325.0,EBITDA,Orçado
+2024,3,2024-03-01,Unidade Sudeste,666900.0,EBITDA,Orçado
+2024,3,2024-03-01,Unidade Sul,436050.0,EBITDA,Orçado
+2024,4,2024-04-01,Unidade Nordeste,274995.0,EBITDA,Orçado
+2024,4,2024-04-01,Unidade Sudeste,680940.0,EBITDA,Orçado
+2024,4,2024-04-01,Unidade Sul,445230.0,EBITDA,Orçado
+2024,5,2024-05-01,Unidade Nordeste,283500.0,EBITDA,Orçado
+2024,5,2024-05-01,Unidade Sudeste,702000.0,EBITDA,Orçado
+2024,5,2024-05-01,Unidade Sul,459000.0,EBITDA,Orçado
+2024,6,2024-06-01,Unidade Nordeste,289170.0,EBITDA,Orçado
+2024,6,2024-06-01,Unidade Sudeste,716040.0,EBITDA,Orçado
+2024,6,2024-06-01,Unidade Sul,468180.0,EBITDA,Orçado
+2024,7,2024-07-01,Unidade Nordeste,283500.0,EBITDA,Orçado
+2024,7,2024-07-01,Unidade Sudeste,702000.0,EBITDA,Orçado
+2024,7,2024-07-01,Unidade Sul,459000.0,EBITDA,Orçado
+2024,8,2024-08-01,Unidade Nordeste,292005.0,EBITDA,Orçado
+2024,8,2024-08-01,Unidade Sudeste,723060.0,EBITDA,Orçado
+2024,8,2024-08-01,Unidade Sul,472770.0,EBITDA,Orçado
+2024,9,2024-09-01,Unidade Nordeste,294840.0,EBITDA,Orçado
+2024,9,2024-09-01,Unidade Sudeste,730080.0,EBITDA,Orçado
+2024,9,2024-09-01,Unidade Sul,477360.0,EBITDA,Orçado
+2024,10,2024-10-01,Unidade Nordeste,303345.0,EBITDA,Orçado
+2024,10,2024-10-01,Unidade Sudeste,751140.0,EBITDA,Orçado
+2024,10,2024-10-01,Unidade Sul,491130.0,EBITDA,Orçado
+2024,11,2024-11-01,Unidade Nordeste,317520.0,EBITDA,Orçado
+2024,11,2024-11-01,Unidade Sudeste,786240.0,EBITDA,Orçado
+2024,11,2024-11-01,Unidade Sul,514080.0,EBITDA,Orçado
+2024,12,2024-12-01,Unidade Nordeste,334530.0,EBITDA,Orçado
+2024,12,2024-12-01,Unidade Sudeste,828360.0,EBITDA,Orçado
+2024,12,2024-12-01,Unidade Sul,541620.0,EBITDA,Orçado
+2025,1,2025-01-01,Unidade Nordeste,269438.4000000001,EBITDA,Orçado
+2025,1,2025-01-01,Unidade Sudeste,667180.8000000004,EBITDA,Orçado
+2025,1,2025-01-01,Unidade Sul,436233.59999999986,EBITDA,Orçado
+2025,2,2025-02-01,Unidade Nordeste,263314.79999999993,EBITDA,Orçado
+2025,2,2025-02-01,Unidade Sudeste,652017.5999999999,EBITDA,Orçado
+2025,2,2025-02-01,Unidade Sul,426319.19999999984,EBITDA,Orçado
+2025,3,2025-03-01,Unidade Nordeste,290871.0,EBITDA,Orçado
+2025,3,2025-03-01,Unidade Sudeste,720252.0,EBITDA,Orçado
+2025,3,2025-03-01,Unidade Sul,470934.0,EBITDA,Orçado
+2025,4,2025-04-01,Unidade Nordeste,296994.5999999999,EBITDA,Orçado
+2025,4,2025-04-01,Unidade Sudeste,735415.1999999997,EBITDA,Orçado
+2025,4,2025-04-01,Unidade Sul,480848.40000000014,EBITDA,Orçado
+2025,5,2025-05-01,Unidade Nordeste,306180.0,EBITDA,Orçado
+2025,5,2025-05-01,Unidade Sudeste,758160.0,EBITDA,Orçado
+2025,5,2025-05-01,Unidade Sul,495720.0,EBITDA,Orçado
+2025,6,2025-06-01,Unidade Nordeste,312303.5999999998,EBITDA,Orçado
+2025,6,2025-06-01,Unidade Sudeste,773323.1999999997,EBITDA,Orçado
+2025,6,2025-06-01,Unidade Sul,505634.40000000014,EBITDA,Orçado
+2025,7,2025-07-01,Unidade Nordeste,306180.0,EBITDA,Orçado
+2025,7,2025-07-01,Unidade Sudeste,758160.0,EBITDA,Orçado
+2025,7,2025-07-01,Unidade Sul,495720.0,EBITDA,Orçado
+2025,8,2025-08-01,Unidade Nordeste,315365.4000000002,EBITDA,Orçado
+2025,8,2025-08-01,Unidade Sudeste,780904.8000000003,EBITDA,Orçado
+2025,8,2025-08-01,Unidade Sul,510591.59999999986,EBITDA,Orçado
+2025,9,2025-09-01,Unidade Nordeste,318427.20000000007,EBITDA,Orçado
+2025,9,2025-09-01,Unidade Sudeste,788486.3999999997,EBITDA,Orçado
+2025,9,2025-09-01,Unidade Sul,515548.80000000016,EBITDA,Orçado
+2025,10,2025-10-01,Unidade Nordeste,327612.5999999998,EBITDA,Orçado
+2025,10,2025-10-01,Unidade Sudeste,811231.1999999997,EBITDA,Orçado
+2025,10,2025-10-01,Unidade Sul,530420.4000000001,EBITDA,Orçado
+2025,11,2025-11-01,Unidade Nordeste,342921.5999999998,EBITDA,Orçado
+2025,11,2025-11-01,Unidade Sudeste,849139.1999999997,EBITDA,Orçado
+2025,11,2025-11-01,Unidade Sul,555206.4000000001,EBITDA,Orçado
+2025,12,2025-12-01,Unidade Nordeste,361292.4000000002,EBITDA,Orçado
+2025,12,2025-12-01,Unidade Sudeste,894628.8000000003,EBITDA,Orçado
+2025,12,2025-12-01,Unidade Sul,584949.5999999999,EBITDA,Orçado
+2024,1,2024-01-01,Unidade Nordeste,233640.44999999995,EBITDA,Realizado
+2024,1,2024-01-01,Unidade Sudeste,604298.1699999999,EBITDA,Realizado
+2024,1,2024-01-01,Unidade Sul,426092.2399999999,EBITDA,Realizado
+2024,2,2024-02-01,Unidade Nordeste,263142.7700000001,EBITDA,Realizado
+2024,2,2024-02-01,Unidade Sudeste,596770.48,EBITDA,Realizado
+2024,2,2024-02-01,Unidade Sul,451274.4400000002,EBITDA,Realizado
+2024,3,2024-03-01,Unidade Nordeste,282161.4699999998,EBITDA,Realizado
+2024,3,2024-03-01,Unidade Sudeste,728388.3699999996,EBITDA,Realizado
+2024,3,2024-03-01,Unidade Sul,420897.3400000001,EBITDA,Realizado
+2024,4,2024-04-01,Unidade Nordeste,253821.0,EBITDA,Realizado
+2024,4,2024-04-01,Unidade Sudeste,613571.1200000001,EBITDA,Realizado
+2024,4,2024-04-01,Unidade Sul,472674.31999999983,EBITDA,Realizado
+2024,5,2024-05-01,Unidade Nordeste,324954.7400000001,EBITDA,Realizado
+2024,5,2024-05-01,Unidade Sudeste,642046.1000000006,EBITDA,Realizado
+2024,5,2024-05-01,Unidade Sul,469277.2799999998,EBITDA,Realizado
+2024,6,2024-06-01,Unidade Nordeste,251291.2300000002,EBITDA,Realizado
+2024,6,2024-06-01,Unidade Sudeste,727979.7299999996,EBITDA,Realizado
+2024,6,2024-06-01,Unidade Sul,475429.18999999994,EBITDA,Realizado
+2024,7,2024-07-01,Unidade Nordeste,328241.16000000003,EBITDA,Realizado
+2024,7,2024-07-01,Unidade Sudeste,678842.9299999994,EBITDA,Realizado
+2024,7,2024-07-01,Unidade Sul,463477.78,EBITDA,Realizado
+2024,8,2024-08-01,Unidade Nordeste,262803.3099999998,EBITDA,Realizado
+2024,8,2024-08-01,Unidade Sudeste,705203.7699999998,EBITDA,Realizado
+2024,8,2024-08-01,Unidade Sul,534676.49,EBITDA,Realizado
+2024,9,2024-09-01,Unidade Nordeste,321147.3099999998,EBITDA,Realizado
+2024,9,2024-09-01,Unidade Sudeste,659142.7999999999,EBITDA,Realizado
+2024,9,2024-09-01,Unidade Sul,397610.52000000014,EBITDA,Realizado
+2024,10,2024-10-01,Unidade Nordeste,306487.08999999997,EBITDA,Realizado
+2024,10,2024-10-01,Unidade Sudeste,748179.5900000001,EBITDA,Realizado
+2024,10,2024-10-01,Unidade Sul,534034.1200000001,EBITDA,Realizado
+2024,11,2024-11-01,Unidade Nordeste,303229.72,EBITDA,Realizado
+2024,11,2024-11-01,Unidade Sudeste,756721.3500000001,EBITDA,Realizado
+2024,11,2024-11-01,Unidade Sul,535577.8700000002,EBITDA,Realizado
+2024,12,2024-12-01,Unidade Nordeste,363782.78,EBITDA,Realizado
+2024,12,2024-12-01,Unidade Sudeste,939123.7599999995,EBITDA,Realizado
+2024,12,2024-12-01,Unidade Sul,514887.99,EBITDA,Realizado
+2025,1,2025-01-01,Unidade Nordeste,286283.75,EBITDA,Realizado
+2025,1,2025-01-01,Unidade Sudeste,682179.0700000003,EBITDA,Realizado
+2025,1,2025-01-01,Unidade Sul,386448.86,EBITDA,Realizado
+2025,2,2025-02-01,Unidade Nordeste,281710.15,EBITDA,Realizado
+2025,2,2025-02-01,Unidade Sudeste,629927.1400000004,EBITDA,Realizado
+2025,2,2025-02-01,Unidade Sul,461238.65,EBITDA,Realizado
+2025,3,2025-03-01,Unidade Nordeste,366191.49999999977,EBITDA,Realizado
+2025,3,2025-03-01,Unidade Sudeste,810860.7699999998,EBITDA,Realizado
+2025,3,2025-03-01,Unidade Sul,475612.4800000002,EBITDA,Realizado
+2025,4,2025-04-01,Unidade Nordeste,186584.32000000018,EBITDA,Realizado
+2025,4,2025-04-01,Unidade Sudeste,550884.8200000008,EBITDA,Realizado
+2025,4,2025-04-01,Unidade Sul,229276.23999999953,EBITDA,Realizado
+2025,5,2025-05-01,Unidade Nordeste,228945.80000000016,EBITDA,Realizado
+2025,5,2025-05-01,Unidade Sudeste,558244.5100000002,EBITDA,Realizado
+2025,5,2025-05-01,Unidade Sul,333166.4900000002,EBITDA,Realizado
+2025,6,2025-06-01,Unidade Nordeste,248609.1399999999,EBITDA,Realizado
+2025,6,2025-06-01,Unidade Sudeste,573349.6499999999,EBITDA,Realizado
+2025,6,2025-06-01,Unidade Sul,418830.8700000001,EBITDA,Realizado
+2025,7,2025-07-01,Unidade Nordeste,201799.84000000032,EBITDA,Realizado
+2025,7,2025-07-01,Unidade Sudeste,697485.1699999997,EBITDA,Realizado
+2025,7,2025-07-01,Unidade Sul,254093.53999999992,EBITDA,Realizado
+2025,8,2025-08-01,Unidade Nordeste,219979.69999999972,EBITDA,Realizado
+2025,8,2025-08-01,Unidade Sudeste,518669.2200000002,EBITDA,Realizado
+2025,8,2025-08-01,Unidade Sul,285272.1699999997,EBITDA,Realizado
+2025,9,2025-09-01,Unidade Nordeste,259220.6499999999,EBITDA,Realizado
+2025,9,2025-09-01,Unidade Sudeste,458786.7699999993,EBITDA,Realizado
+2025,9,2025-09-01,Unidade Sul,206114.3899999999,EBITDA,Realizado
+2025,10,2025-10-01,Unidade Nordeste,336469.58999999985,EBITDA,Realizado
+2025,10,2025-10-01,Unidade Sudeste,569767.1099999999,EBITDA,Realizado
+2025,10,2025-10-01,Unidade Sul,250755.1800000004,EBITDA,Realizado
+2025,11,2025-11-01,Unidade Nordeste,329173.6499999999,EBITDA,Realizado
+2025,11,2025-11-01,Unidade Sudeste,723751.9799999995,EBITDA,Realizado
+2025,11,2025-11-01,Unidade Sul,354444.3299999994,EBITDA,Realizado
+2025,12,2025-12-01,Unidade Nordeste,374721.98,EBITDA,Realizado
+2025,12,2025-12-01,Unidade Sudeste,758812.9500000002,EBITDA,Realizado
+2025,12,2025-12-01,Unidade Sul,359399.7600000001,EBITDA,Realizado
